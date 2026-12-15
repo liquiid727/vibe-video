@@ -1,0 +1,9 @@
+work/
+node_modules/
+.venv/
+.playwright-cli/
+output/playwright/
+*.log
+.DS_Store
+scene/gsap.min.js
+scene/lines.js

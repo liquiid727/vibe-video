@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 年度订单量 · 模拟数据</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#101F1D;--paper:#F7F7F1;--pine:#007D6D;--mint:#8DF2C3;--rule:#bccac4;--sub:#50685f}
+body{margin:0;background:var(--paper);color:var(--ink);font:25px/1.2 "Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:1600px;position:absolute;left:50%;top:50%;height:760px;transform:translate(-50%,-50%) scale(var(--scale,1));padding:34px 60px}
+header,footer,.line,.title,.row,.data,.side{display:flex;align-items:center;justify-content:space-between}
+header{height:110px;border-bottom:3px solid;align-items:baseline;padding-top:8px}
+h1{font-size:62px;letter-spacing:-2px;line-height:1.1;margin:0;font-weight:650}
+h1 span{font-weight:500;color:var(--pine);letter-spacing:-3px;margin-right:23px}
+#stamp{font-weight:550;color:var(--pine);display:flex;align-items:center;gap:13px}
+#stamp:before{content:"";width:16px;height:16px;background:var(--pine);border-radius:50%}
+article{display:grid;grid-template-columns:475px 1fr;gap:70px;height:472px;padding:28px 0}
+.line{height:50px;color:var(--sub);font-size:25px}
+.row{height:91px;border-top:1px solid var(--rule);font-size:32px;letter-spacing:1px}
+.row small{font-size:27px;margin-left:23px;color:var(--sub);letter-spacing:0}
+input{width:160px;text-align:right;background:transparent;outline:none;border:2px solid transparent;color:var(--ink);padding:6px 14px;font:500 45px/1 "Helvetica Neue","Arial",sans-serif;margin-right:-16px}
+.row input:focus,.row:hover input{background:#e3f5ec;border-color:var(--pine)}
+.row.changed input{color:var(--pine);font-weight:650}
+.row input::selection{background:var(--pine);color:white}
+.edit{display:flex;align-items:center;gap:10px}
+figure{position:relative;margin:0;padding:0 0 0 64px;border-left:1px solid var(--rule)}
+.plot{height:334px;display:flex;justify-content:space-evenly;align-items:flex-end;position:relative;border-bottom:2px solid var(--ink);background:repeating-linear-gradient(to top,transparent 0 calc(25% - 1px),#CDD7D1 calc(25% - 1px) 25%)}
+.col{width:137px;position:relative;background:#82BEB0;transition:height .44s cubic-bezier(.2,.75,.24,1);will-change:height}
+.col:nth-child(4){background:var(--pine)}
+.col.changed{background:var(--pine)}
+.col.changed:after{position:absolute;content:"";top:0;left:0;right:0;height:9px;background:var(--mint)}
+.num,.q{position:absolute;text-align:center;left:-27px;width:191px}
+.num{bottom:100%;font-weight:550;font-size:42px;padding-bottom:6px;background:linear-gradient(transparent,var(--paper) 26% 75%,transparent)}
+.col:nth-child(4) .num,.col.changed .num{color:var(--pine);font-weight:700}
+.q{top:calc(100% + 12px);font-size:26px;letter-spacing:1px;font-weight:550}
+footer{height:110px;border-top:2px solid var(--ink);padding-top:14px}
+.side{justify-content:start;gap:24px;font-size:28px}
+#total{font-weight:600;letter-spacing:-2px;font-size:65px}
+#delta{font-size:24px;color:var(--pine);font-weight:550}
+button{font:550 25px "PingFang SC",sans-serif;cursor:pointer;display:flex;align-items:center;gap:19px;justify-content:center;color:var(--ink);border:0;background:none;padding:0}
+#export{background:var(--ink);color:white;width:265px;height:72px;border-radius:3px}
+#export:hover{background:var(--pine)}
+#export svg{color:var(--mint)}
+#reset{margin-right:39px;font-size:23px;color:var(--sub)}
+#reset:hover{color:var(--pine)}
+</style>
+<main>
+<header><h1><span>2026</span>年度订单量</h1><div id="stamp">模拟数据</div></header>
+<article>
+<section><div class="line">季度<div class="edit"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21l5-1 13-13-4-4L4 16zM14 6l4 4"/></svg>订单量（单）</div></div><div id="fields"></div></section>
+<figure><div class="line">季度对比<span>单位 · 单</span></div><div class="plot" id="plot"></div></figure>
+</article>
+<footer><div class="side">全年合计<strong id="total"></strong>单<span id="delta"></span></div>
+<div class="data"><button id="reset" type="button">还原数据</button><button id="export" type="button"><span>导出 PPTX</span><svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 2v17m-7-7 7 7 7-7M4 19v7h22v-7"/></svg></button></div></footer>
+</main>
+<script src="vendor/pptxgen.bundle.js"></script>
+<script src="deck.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const months=[70,80,90,105,100,115,85,90,105,100,120,140];
+const sum=arr=>arr.reduce((a,b)=>a+b,0);
+const orig=[0,3,6,9].map(start=>sum(months.slice(start,start+3)));
+const fmt=n=>n.toLocaleString('en-US');
+const adjust=()=>document.documentElement.style.setProperty('--scale',Math.min(innerWidth/1600,innerHeight/760));
+addEventListener('resize',adjust);adjust();
+let data=orig.slice();
+orig.forEach((n,i)=>{
+  const q='Q'+(i+1);
+  $('fields').insertAdjacentHTML('beforeend','<label class="row"><span>'+q+'<small>'+['第一季度','第二季度','第三季度','第四季度'][i]+'</small></span><input autocomplete="off" maxlength="4" inputmode="numeric" aria-label="'+q+' 订单量" id="'+q.toLowerCase()+'" value="'+n+'"></label>');
+  $('plot').insertAdjacentHTML('beforeend','<div class="col"><span class="num"></span><span class="q">'+q+'</span></div>');
+  const inp=$(q.toLowerCase());
+  inp.onfocus=()=>inp.select();
+  inp.oninput=()=>{inp.value=inp.value.replace(/\D/g,'').slice(0,4);if(inp.value){data[i]=Number(inp.value);paint()}};
+  inp.onblur=()=>inp.value=data[i];
+  inp.onkeydown=e=>{if(e.key==='Enter')inp.blur()};
+});
+function paint(){
+ const diff=sum(data)-sum(orig);
+ const max=Math.max(480,...data);
+ data.forEach((n,i)=>{
+  const col=$('plot').children[i];
+  col.style.height=(268*n/max)+'px';
+  col.firstChild.textContent=n;
+  col.classList.toggle('changed',orig[i]!==n);
+  $('fields').children[i].classList.toggle('changed',orig[i]!==n);
+ });
+ $('stamp').textContent=data.some((n,i)=>n!==orig[i])?'模拟数据 · 已调整':'模拟数据';
+ $('total').textContent=fmt(sum(data));
+ $('delta').textContent=diff?'较原表 '+(diff>0?'+':'−')+fmt(Math.abs(diff))+' 单':'';
+}
+paint();
+$('reset').onclick=()=>{data=orig.slice();data.forEach((n,i)=>$('q'+(i+1)).value=n);paint()};
+$('export').onclick=async()=>{
+ const label=$('export').firstChild;
+ try{await makeDeck(data.slice());label.textContent='已导出'}catch(e){label.textContent='导出失败';console.error(e)}
+ setTimeout(()=>label.textContent='导出 PPTX',2400);
+};
+</script>
+</html>

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><title>2026 · Agent 进化史</title>
+<style>
+*{margin:0}body{background:#101f1c}#stage{position:relative;width:1920px;height:1080px;overflow:hidden}canvas{position:absolute;inset:0;z-index:2}video{position:absolute;left:112px;top:112px;width:1696px;height:805.6px;background:#f7f7f1}
+</style></head>
+<body><main id="stage" data-composition-id="review" data-start="0" data-duration="50" data-width="1920" data-height="1080" data-fps="30">
+<video id="demo" data-start="39" data-duration="9" data-track-index="1" src="demo.mp4" muted playsinline preload="auto"></video>
+<canvas width="1920" height="1080" id="ink"></canvas>
+<audio id="master" src="mix.wav" data-start="0" data-duration="50" data-track-index="2"></audio>
+</main>
+<script src="gsap.min.js"></script>
+<script src="lines.js"></script><script src="pointer.js"></script>
+<script src="film.js"></script>
+<script>
+const playhead={seconds:0};
+const review=gsap.timeline({paused:true});
+review.to(playhead,{seconds:50,duration:50,ease:'none',onUpdate:()=>window.paintFrame(playhead.seconds)},0);
+window.__timelines=window.__timelines||{};
+window.__timelines.review=review;
+window.paintFrame(0);
+</script></body></html>

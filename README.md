@@ -11,4 +11,14 @@
 
 初稿记录选题形成时的想法。产品名称和日期请对照流程文档里的事实校对表。
 
-[打开 feature-2026-review 分支查看样片与制作工程](https://github.com/liquiid727/vibe-video/tree/feature-2026-review)
+## 50 秒跨章样片
+
+[观看或下载 MP4](https://github.com/liquiid727/vibe-video/raw/refs/heads/feature-2026-review/previews/pilot.mp4) · [中文字幕](previews/pilot.zh-CN.srt) · [工程与重渲染](pilot/README.md) · [分镜](DESIGN.md) · [质检](quality-report.md)
+
+![从年终汇报到季度数字核验的 12 帧预览](previews/contact-sheet.jpg)
+
+样片含中文合成试读、原创配乐和模拟数据演示。39 秒起展示在本地网页修改第四季度订单量并导出 PPTX 的过程。三家产品横测留待正片。
+
+- [交互年报与运行说明](pilot/report/README.md)
+- [改数前 PPTX](pilot/report/exports/2026-orders-before.pptx) · [改数后 PPTX](pilot/report/exports/2026-orders-after.pptx)
+- [封面排版](previews/cover.png) · [技术图参考](previews/stack.png)

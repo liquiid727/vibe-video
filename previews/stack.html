@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf-8><title>03 · 回查原表</title>
+<style>body{margin:0;background:#102421;color:#f6f6ef;font:600 2vw Arial,"PingFang SC",sans-serif}main{padding:4vw 6vw}header,footer{display:flex;justify-content:space-between;font:1.55vw monospace;color:#9bc2b9}h1{font-size:4.7vw;margin:4vw 0}em{font-style:normal;color:#58ecc0}svg{width:100%;font-size:35px;fill:white;text-anchor:middle}small{display:block;color:#aac4bd;font:24px monospace}footer{border-top:1px solid #52746a;padding-top:1.6vw}</style>
+<main><header>03　/　INSIDE THE AGENT<span>执行与验证　·　流程示意</span></header>
+<h1>图表里的 <em>360 单</em>，是怎么算出来的？</h1>
+<svg viewBox="0 0 1600 480">
+<path d="M160 150H1440" stroke="#799b92" stroke-width="3"/>
+<path d="M380 140l15 10-15 10M805 140l15 10-15 10M1230 140l15 10-15 10" fill="none" stroke="#dcf1ea" stroke-width="4"/>
+<path d="M1435 208V320Q1435 350 1405 350H190Q160 350 160 320V225m-12 16 12-16 12 16" fill="none" stroke="#58ecc0" stroke-width="5"/>
+<rect x="580" y="312" width="440" height="75" fill="#102421"/><text x="800" y="363" fill="#58ecc0">回查原表，核对季度总数</text>
+</svg>
+<footer>年报任务　/　模拟订单数据<span>10 月 100 单　＋　11 月 120 单　＋　12 月 140 单</span></footer></main>
+<script>
+['读取原表','调用计算工具','生成图表','核验结果'].forEach((s,i)=>{
+document.querySelector('svg').insertAdjacentHTML('beforeend',`<g transform="translate(${160+425*i} 0)"><text y="47" fill="#9bc2b9" font-size="26" font-family="monospace">${['CONTEXT','TOOLS','OUTPUT','EVALS'][i]}</text><rect x="-157" y="90" width="314" height="120" rx="18" stroke="${i===3?'#58ecc0':'#57776d'}" stroke-width="2" fill="${i===3?'#58ecc0':'#1b3732'}"/><text y="163" fill="${i===3?'#102421':'white'}">${s}</text></g>`)
+})
+</script>
