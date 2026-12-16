@@ -14,6 +14,8 @@ NEWS = {
     '08-queue.svg': ('回到深圳安装桌旁 · 3 月 6 日','深圳特区报 · 3 月 9 日','https://pub.timedg.com/s/2026-03/09/AP69ae8a53e4b0a0e2a292df70.html','https://pub.timedg.com//images/202603/09/69ae8a53e4b0a0e20db79583.jpeg'),
 }
 
+PRODUCTS = {'dots': {'name': 'OpenAI · Dots', 'url': 'https://openai.com/index/introducing-dots/', 'images': [['反馈整理', 'https://images.ctfassets.net/kftzwdyauwt9/1xROyxcQu9wVqdHbbOjetz/4598e195e1e8acb11b66dd7f340fde12/introducing-dots-carousel-feedback.png'], ['数据分析', 'https://images.ctfassets.net/kftzwdyauwt9/2ADI0hAjbA1bMau54PP90I/449d54baf7746f6f73a3c5fdfe5fecb3/introducing-dots-carousel-analysis.png'], ['提案', 'https://images.ctfassets.net/kftzwdyauwt9/6FLrjxbFjTxYrhc6wKch43/85e34bf667a7837764568873e39a21b7/introducing-dots-carousel-proposal.png'], ['内容制作', 'https://images.ctfassets.net/kftzwdyauwt9/2Fkq1Gdj9qCPROo9D0OcYV/b0f10d9782bad4c8fe13545441a38a30/introducing-dots-carousel-content.png']], 'videos': [['播放介绍', 'https://cdn.openai.com/ctf-cdn/dots/media/dots-intro-light-3748f20cb2d89530.mp4']]}, 'star': {'name': '制作组访谈 · 澎湃号', 'url': 'https://www.thepaper.cn/newsDetail_forward_34598484', 'images': [['咖啡馆', 'https://imgpai.thepaper.cn/pphimage/20261201/9b4b514a-6eee-4df0-a192-be415ec0fdea.jpg'], ['吧台对话', 'https://imgpai.thepaper.cn/pphimage/20261201/fdc15ecd-6e6e-4473-9ee2-ffa13d8d7ed9.jpg'], ['烹饪界面', 'https://imgpai.thepaper.cn/pphimage/20261201/d6a1b2bf-dc34-4cae-9ec1-230f0618d829.jpg'], ['访谈现场', 'https://imgpai.thepaper.cn/newpai/image/media/1796614438309_4RxpFy_1796614438455.jpg']], 'videos': []}, 'pub': {'name': 'PUBG · 42.1 公告配图', 'url': 'https://pubg.com/en/news/10179', 'images': [['活动配图', 'https://wstatic-prod-boc.krafton.com/common/news/20260612/kr5RhL8D.jpg']], 'videos': [['现场演示 ↗', 'https://www.youtube.com/watch?v=OdtFL1CDDwc'], ['技术回放 ↗', 'https://www.youtube.com/watch?v=JaD6ZFNQgU8']]}, 'sky': {'name': 'OpenAI · Skydive', 'url': 'https://openai.com/index/meet-skydive/', 'images': [['启动入口', 'https://images.ctfassets.net/kftzwdyauwt9/2LaaQFnFdEFT1Zd8U65sKK/8fed9d66c4e8fb2bf42c392b73e89992/skydive-chatgpt-entry-point.png'], ['桌面操作', 'https://images.ctfassets.net/kftzwdyauwt9/5ON8TpNvUDmxxaoyZikbxL/83fc5ad49b8283ebe1a28876ed9550f6/skydive-macos-dock-hover.png']], 'videos': [['官方演示 ↗', 'https://www.youtube.com/watch?v=suIHOhNhgao']]}}
+
 CHAPTER = re.compile(r"## (\d{2})\s+\[([^\]]+)\]\([^)]+\)\s+(\d\d:\d\d–\d\d:\d\d)")
 PICTURE = re.compile(r"!\[([^\]]*)\]\(([^)]+\.svg)\)")
 DIRECTION = re.compile(r"【([^】]+)】\s*(.*)", re.S)
@@ -91,7 +93,7 @@ def render_reader(md: str, dest: Path) -> None:
         '{before}<p class="speech">{speech}</p>{after}</article>'.format(**line)
         for line in lines
     )
-    html = (PAGE.replace("/*NEWS*/", json.dumps(news,ensure_ascii=False)).replace("<!--options-->", options)
+    html = (PAGE.replace("/*PRODUCTS*/", json.dumps(PRODUCTS,ensure_ascii=False)).replace("/*NEWS*/", json.dumps(news,ensure_ascii=False)).replace("<!--options-->", options)
             .replace("<!--frames-->", frames)
             .replace("<!--script-->", script))
     dest.write_text(html, encoding="utf-8")
@@ -102,7 +104,7 @@ PAGE = r"""<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: https://pub.timedg.com https://www-file.huawei.com; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: https://pub.timedg.com https://www-file.huawei.com https://images.ctfassets.net https://imgpai.thepaper.cn https://wstatic-prod-boc.krafton.com; media-src https://cdn.openai.com; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
 <title>2026 Agent 年度回顾 · 导演对读</title>
 <style>
 :root {
@@ -256,6 +258,12 @@ dialog p { color:white; text-align:center; margin-top:12px; font-size:15px; line
   figure { align-content:center }
   #script { border-top:0; border-left:1px solid var(--rule) }
 }
+#material {grid-column:span 2;display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+#material:empty,#clip[hidden],#frame[hidden]{display:none}
+#material>* {font-size:13px;padding:6px 10px;background:#e2f3e9;text-decoration:none;color:var(--ink);border-radius:6px}
+#material .chosen {background:var(--ink);color:white}
+#clip {width:100%;aspect-ratio:16/9;max-height:42vh;background:#103a32;grid-column:span 2}
+@media(max-width:820px){#clip{max-height:23vh}#material{flex-wrap:nowrap;overflow:auto;max-width:88vw}#material>*{white-space:nowrap}}
 </style>
 </head>
 <body>
@@ -288,6 +296,8 @@ dialog p { color:white; text-align:center; margin-top:12px; font-size:15px; line
       <!--frames-->
       <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></span>
     </button>
+    <video id="clip" controls playsinline hidden></video>
+    <div id="material"></div>
     <div id="newsbar" hidden><a id="source" target="_blank" rel="noopener noreferrer"></a><button id="switchPic"></button></div>
     <figcaption><span id="shot" class="mono"></span><span id="caption"></span></figcaption>
   </figure>
@@ -309,6 +319,52 @@ dialog p { color:white; text-align:center; margin-top:12px; font-size:15px; line
 <script>
 const $ = id => document.getElementById(id)
 const panel = $('script'), rows = [...panel.children], chapters = $('chapters')
+const products = /*PRODUCTS*/
+let productInfo
+function material(row){
+  const n = rows.filter(r=>r.dataset.chapter===row.dataset.chapter).indexOf(row)
+  const k = row.dataset.chapter+'-'+n
+  const selection = {'3-1':['sky',0],'6-0':['dots',0],'6-1':['dots',1],
+    '6-2':['dots',-1],'6-3':['star',0],'6-4':['star',1],'6-5':['star',-1],
+    '6-6':['pub',0],'6-7':['pub',-1],'6-8':['pub',0],'7-0':['sky',1]}[k]
+  const bar=$('material'),clip=$('clip')
+  function reset(){
+    clip.pause();clip.hidden=true;$('frame').hidden=false
+    clip.removeAttribute('src');clip.load()
+  }
+  reset();bar.replaceChildren();productInfo=null
+  if(!selection)return
+  const [key,start]=selection, group=products[key]
+  function choose(i){
+    reset()
+    if(key==='dots')bar.querySelector('a').textContent='播放介绍'
+    productInfo=[group.images[i][0]+' · '+group.name,group.name,group.url,group.images[i][1]+(group.images[i][1].includes('images.ctfassets.net')?'?w=1200&fm=webp&q=78':'')]
+    preferPhoto=i!==-1
+    Array.from(bar.children).forEach((b,j)=>b.classList.toggle('chosen',i===j && preferPhoto))
+    displayArt()
+  }
+  group.images.forEach(([label,url],i)=>{
+    const btn=document.createElement('button')
+    btn.textContent=label;btn.onclick=()=>choose(i);bar.append(btn)
+  })
+  for(const [label,url] of group.videos){
+    const link=document.createElement('a')
+    link.textContent=label;link.href=url;link.target='_blank';link.rel='noopener noreferrer'
+    if(url.endsWith('.mp4')) link.onclick=e=>{
+      e.preventDefault()
+      if(!clip.hidden){reset();link.textContent=label;return}
+      clip.src=url;clip.hidden=false;$('frame').hidden=true
+      link.textContent='返回截图'
+      clip.play().catch(()=>{if(clip.hidden)return; reset();link.onclick=null;link.textContent='打开原视频 ↗'})
+    }
+    bar.append(link)
+  }
+  const i=Math.max(0,start)
+  productInfo=[group.images[i][0]+' · '+group.name,group.name,group.url,group.images[i][1]+(group.images[i][1].includes('images.ctfassets.net')?'?w=1200&fm=webp&q=78':'')]
+
+  preferPhoto=start>=0
+  if(preferPhoto)bar.children[i].classList.add('chosen')
+}
 const news = /*NEWS*/
 const remote = new Image()
 remote.referrerPolicy = 'no-referrer'
@@ -317,7 +373,7 @@ $('frame').prepend(remote)
 let preferPhoto = true
 function displayArt(){
   const {art,caption}=rows[active].dataset
-  const info=news[art]
+  const info=productInfo || news[art]
   const local=$('art-'+art)
   if (image) image.hidden=true
   $('newsbar').hidden=!info
@@ -328,7 +384,7 @@ function displayArt(){
     $('source').textContent=credit+' ↗'
     if(preferPhoto && remote.src!==url) remote.src=url
     if(preferPhoto && remote.complete && remote.naturalWidth) image=remote
-    $('switchPic').textContent=image===remote?'看插图':preferPhoto?(remote.complete?'重试现场照':'加载中…'):'看现场照'
+    $('switchPic').textContent=image===remote?'看插图':preferPhoto?(remote.complete?'重试图片':'加载中…'):'看原图'
   }
   image.hidden=false
   image.alt=image===remote?info[0]:caption
@@ -336,6 +392,7 @@ function displayArt(){
 }
 remote.onload=remote.onerror=displayArt
 $('switchPic').onclick=()=>{
+  if(!$('clip').hidden)$('material a').click()
   preferPhoto=image!==remote
   if(preferPhoto && !remote.naturalWidth)remote.removeAttribute('src')
   displayArt()
@@ -356,6 +413,8 @@ function show(index) {
   $('number').textContent = 'CH. ' + no
   $('title').textContent = title
   $('time').textContent = time
+  preferPhoto=true
+  material(row)
   displayArt()
   $('shot').textContent = '图 ' + pad(Number(art) + 1)
 

@@ -4,11 +4,21 @@
 
 同一个问题串起三个案例。**过去发生的事，有没有改变它下一次的行为？** 选三个不同的时间尺度，镜头分别等待一天、离开再回来、观察一瞬间的响应。
 
+## 操作镜头怎么接
+
+在[对读页](reader.html)选第 06 章，跟着口播换图。下列秒数是正片预留时间。外部画面仅供选材，发布前核对使用许可。
+
+| 正片位置 | 画面和剪点 | 证据范围 |
+|---|---|---|
+| 16:00–16:50 | 主持人讲狗的反应，切 [Dots 官方介绍片](https://cdn.openai.com/ctf-cdn/dots/media/dots-intro-light-3748f20cb2d89530.mp4)。从聊天侧移到工作区，先看[反馈整理](https://images.ctfassets.net/kftzwdyauwt9/1xROyxcQu9wVqdHbbOjetz/4598e195e1e8acb11b66dd7f340fde12/introducing-dots-carousel-feedback.png)，再看[分析结果](https://images.ctfassets.net/kftzwdyauwt9/2ADI0hAjbA1bMau54PP90I/449d54baf7746f6f73a3c5fdfe5fecb3/introducing-dots-carousel-analysis.png)。谈到模拟房源时切回两间小屋。 | 官方工作示例与找房设想分开标注。 |
+| 16:50–17:40 | [咖啡馆全景](https://imgpai.thepaper.cn/pphimage/20261201/9b4b514a-6eee-4df0-a192-be415ec0fdea.jpg)停两秒，切[吧台对话](https://imgpai.thepaper.cn/pphimage/20261201/fdc15ecd-6e6e-4473-9ee2-ffa13d8d7ed9.jpg)，留时间读气泡。说到橙色花盆，换回插画。 | 访谈画面只能说明场景。跨天测试留出两次实际录屏的位置。 |
+| 17:40–18:34 | 用[现场演示](https://www.youtube.com/watch?v=OdtFL1CDDwc)里一组连续的语音与动作，保留原声，再切行为树图。原理可对照[GDC 回放](https://www.youtube.com/watch?v=JaD6ZFNQgU8)。 | 不拼接不同回合冒充同一次响应。 |
+
 ## 16:00–16:50　Dots 何时值得打断我
 
 > 【说给养宠物的朋友听 · 念完条件停一下】假如房源标题写着“近地铁、采光好、租金合适”，我已经在看沙发摆哪儿了。往下一划，最后一行小字，**禁止养宠物**。我低头看看狗。它也看着我。行，下一套。
 >
-> 九月底，OpenAI 介绍 Dots 时，提过跟进房源的例子。你离开对话，它可以继续关注变化。十二月，开放范围又扩大了。这个产品我最想试的，恰好是它能不能少给我发一条消息。
+> 九月底，OpenAI 介绍 Dots 时，提过跟进房源的例子。你离开对话，它可以继续关注变化。十二月，开放范围又扩大了。屏幕上是官方拿工作任务做的演示。左边交代需求，右边看结果。换到找房子，我最想试的，恰好是它能不能少给我发一条消息。
 >
 > 我会准备两封模拟通知。头一封便宜，禁宠。下一封贵一点，预算内，能带狗。看它什么时候提醒，活动记录里又看到了哪封。要是两封都没动静，咱也不能夸它懂分寸。没准它一封都没看见。
 
