@@ -26,7 +26,7 @@ PRODUCTS = {'dots': {'name': 'OpenAI · Dots',
                       'https://images.ctfassets.net/kftzwdyauwt9/2Fkq1Gdj9qCPROo9D0OcYV/b0f10d9782bad4c8fe13545441a38a30/introducing-dots-carousel-content.png'],
                      ['发布计划',
                       'https://images.ctfassets.net/kftzwdyauwt9/1NZB4F7BL01EyZAiEQdj12/40b5d5cc58214ea082c25d136fb08ebf/introducing-dots-carousel-launch.png']],
-          'videos': [['播放介绍', 'https://cdn.openai.com/ctf-cdn/dots/media/dots-intro-light-3748f20cb2d89530.mp4']]},
+          'videos': [['活动记录说明 ↗','https://openai.com/security-and-privacy/dots-privacy/'],['播放介绍', 'https://cdn.openai.com/ctf-cdn/dots/media/dots-intro-light-3748f20cb2d89530.mp4']]},
  'star': {'name': '制作组访谈 · 澎湃号',
           'url': 'https://www.thepaper.cn/newsDetail_forward_34598484',
           'images': [['咖啡馆', 'https://imgpai.thepaper.cn/pphimage/20261201/9b4b514a-6eee-4df0-a192-be415ec0fdea.jpg'],
@@ -38,11 +38,11 @@ PRODUCTS = {'dots': {'name': 'OpenAI · Dots',
                      ['田园采集', 'https://imgpai.thepaper.cn/pphimage/20261201/f447bfe0-19cc-4f05-a034-3915529eb67d.jpg'],
                      ['舞台互动', 'https://imgpai.thepaper.cn/pphimage/20261201/bfd4aa0c-b810-417a-92ba-ea9e1455b542.jpg'],
                      ['夜间聚会', 'https://imgpai.thepaper.cn/pphimage/20261201/91a293e1-3800-4932-bee9-a338061731f1.jpg']],
-          'videos': []},
+          'videos': [['三测体验 · B站 ↗','https://www.bilibili.com/video/BV1Jrhh6eEve/']]},
  'pub': {'name': 'PUBG · 42.1 公告配图',
          'url': 'https://pubg.com/en/news/10179',
-         'images': [['活动配图', 'https://wstatic-prod-boc.krafton.com/common/news/20260612/kr5RhL8D.jpg']],
-         'videos': [['现场演示 ↗', 'https://www.youtube.com/watch?v=OdtFL1CDDwc'],
+         'images': [['宣传图 · 非实机', 'https://wstatic-prod-boc.krafton.com/common/news/20260612/kr5RhL8D.jpg']],
+         'videos': [['CPC 产品介绍 ↗','https://www.youtube.com/watch?v=ukV-ZUJ1mTo'], ['现场演示 ↗', 'https://www.youtube.com/watch?v=OdtFL1CDDwc'],
                     ['技术回放 ↗', 'https://www.youtube.com/watch?v=JaD6ZFNQgU8']]},
  'sky': {'name': 'OpenAI · Skydive',
          'url': 'https://openai.com/index/meet-skydive/',
@@ -379,7 +379,7 @@ function material(row){
     '7-4':['513',-1],'7-6':['512',-1],'7-7':['510',-1],
     '3-1':['sky',0],'6-0':['dots',0],'6-1':['dots',1],
     '6-2':['dots',-1],'6-3':['star',0],'6-4':['star',1],'6-5':['star',-1],
-    '6-6':['pub',0],'6-7':['pub',-1],'6-8':['pub',0],'7-0':['sky',1]}[k]
+    '6-6':['pub',0],'6-7':['pub',-1],'6-8':['pub',-1],'7-0':['sky',1]}[k]
   const bar=$('material'),clip=$('clip')
   function reset(){
     clip.pause();clip.hidden=true;$('frame').hidden=false
@@ -390,7 +390,7 @@ function material(row){
   const [key,start]=selection, group=products[key]
   function choose(i){
     reset()
-    if(key==='dots')bar.querySelector('a').textContent='播放介绍'
+    if(key==='dots')bar.querySelector('a[href$=".mp4"]').textContent='播放介绍'
     productInfo=[group.images[i][0]+' · '+group.name,group.name,group.url,group.images[i][1]+(group.images[i][1].includes('images.ctfassets.net')?'?w=1200&fm=webp&q=78':'')]
     preferPhoto=i!==-1
     Array.from(bar.querySelectorAll("button")).forEach((b,j)=>b.classList.toggle('chosen',i===j && preferPhoto))

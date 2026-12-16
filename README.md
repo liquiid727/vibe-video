@@ -4,7 +4,7 @@
 
 从三月深圳排队装“龙虾”切入，回看 2026 年的产品、工程和产业变化。九章，约 25 分钟。资料截至 2026 年 12 月 16 日，实测及拍摄尚未进行。
 
-[打开图文对读页](content/reader.html) · [看带语气的口播稿](content/narration.md) · [只读台词](content/voice.md) · [读策划案](flow.md) · [查来源](content/sources.csv) · [看视觉与分镜](DESIGN.md)
+[打开图文对读页](content/reader.html) · [看带语气的口播稿](content/narration.md) · [只读台词](content/voice.md) · [读策划案](flow.md) · [查来源](content/sources.csv) · [看视觉与分镜](DESIGN.md) · [Remotion 镜头参考库](references/remotion.md)
 
 | 正片 | 内容 |
 |---|---|

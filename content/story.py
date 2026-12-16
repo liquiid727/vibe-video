@@ -106,12 +106,12 @@ def make_story():
                  '能读回日志，还得确认实际结果。')
     add(1,3,'restart','年中 · 让接班的程序先查记录、再看文件',body)
 
-    body = header('01   /   9—12 月','今天没合适的房子。明天呢？','场景示意')
+    body = header('01   /   第二天','会改期了，日历改了吗？','场景示意')
     body += icon('bell',66,246,289,-7)
-    for i,(title,sub) in enumerate([('9 月    Muse  /  Dots','等待新消息'),('10 月    DeepSeek 研究原型','等待新评论'),('11 月    Microsoft Autopilot','明确负责人')]):
+    for i,(title,sub) in enumerate([('昨晚','客户回信，记得叫我'),('今早 · 收到邮件','周二的会改到周四'),('打开日历','周二早上九点，提醒还在')]):
         y=270+113*i
         body += word(411,y,title,40,750) + word(411,y+46,sub,30,500,GREEN)
-    add(1,6,'waiting','年末 · 消息到来之后，谁接着处理？',body)
+    add(1,6,'waiting','邮件到了，日历还没改',body)
 
     body = header('01   /   12 月 15 日  ·  OpenAI 企业样本','占比翻了一倍。工作量呢？','来源  /  OpenAI',True)
     for i, (y,label,n) in enumerate([(259,'半年前',38),(401,'11 月底',76)]):
@@ -122,49 +122,46 @@ def make_story():
     body += word(66,615,'这组数据无法回答“干完了多少活”。',31,550,MINT)
     add(1,8,'share','Agent 类产品输出 token 的占比 · 38% 到 76%，不代表任务完成率',body,INK)
 
-    body = header('02   /   打开同一个收件箱','明早的简报，写哪天？','两封模拟邮件')
-    for i,(time,subject,date) in enumerate([('周一  18:00','原通知','周二 10:00'),('周一  23:58','更正','周四 10:00')]):
-        x=65+555*i
-        body += box(x,230,509,325,WHITE if not i else SUN,20,INK)
-        body += icon('mail',x+29,255,81) + word(x+141,310,time,35,600)
-        body += path(f'M{x+35} 360 h439',INK,2) + word(x+34,417,subject,33,550)
-        body += word(x+31,505,date,67,800)
-    body += mid(600,620,'MCP 接工具   /   Skills 存做法   /   Computer Use 操作界面',30,550)
-    add(2,0,'inbox','两封邮件 · 到了第二天，简报该写哪天？',body)
+    terms = [
+        ('MCP','模型上下文协议','统一工具和数据源的接入方式'),
+        ('Agent Skills','智能体技能','复用任务说明、脚本和模板'),
+        ('Computer Use','电脑操作','识别屏幕并操作软件'),
+        ('Context Engineering','上下文工程','筛选当前步骤所需的信息'),
+        ('Memory','长期记忆','跨会话保存和调用历史信息'),
+        ('Persistent Agent','持续运行的智能体','按时间或事件恢复任务'),
+        ('Multi-Agent','多智能体协作','分工处理任务并汇总结果'),
+        ('Sandbox','沙箱','隔离程序并限制资源访问'),
+        ('Agent Identity','智能体身份','管理权限并追踪操作'),
+        ('Evals','任务评测','按统一标准检验任务表现'),
+    ]
+    for i,(en,cn,desc) in enumerate(terms):
+        body = header('02   /   技术名词快报',cn,f'{i+1:02d}  /  10')
+        body += word(65,325,en,70,750) + box(65,380,1070,6,SUN,3)
+        body += word(65,490,desc,46,600)
+        for j in range(10):
+            body += box(65+j*108,585,96,12,INK if j<=i else FAINT,6)
+        add(2,i,f'term-{i+1:02d}',f'{cn} · {en}',body)
 
-    body = route('02   /   谁在值班？','一封邮件，三种“记住”','举例说明',
-                 [('mail','上下文','原信和更正'),('chat','长期记忆','简报别写客套话'),('check','任务进度','读到第几封')],
-                 '收到新邮件，再找回原来的任务。', arrows=False)
-    add(2,3,'memory','材料、偏好、进度，分别承担什么职责',body)
+    def recap(ch,pos,key,title,lines):
+        body=header(f'{ch:02d}   /   2026 年度盘点',title,'公开资料')
+        for i,(label,desc) in enumerate(lines):
+            y=218+i*131
+            body+=box(65,y,1070,110,SUN if i==0 else WHITE,16)
+            body+=word(90,y+69,label,32,750)+word(400,y+69,desc,32,550)
+        add(ch,pos,key,title,body)
 
-    body = header('02   /   年度工程关键词','Harness Engineering','本片选题',True)
-    for i,(label,sub,keys) in enumerate([('能动手','接入与操作','MCP   /   Skills   /   Computer Use'),
-        ('能接续','选择与记忆','Context   /   Memory   /   Persistent Agent'),
-        ('有边界','分工与授权','Multi-Agent   /   Sandbox   /   Agent Identity'),
-        ('交得出','实际验收','Evals    ·    打开简报看日期')]):
-        y=215+i*100
-        body += box(64,y,1072,86,[FAINT,WHITE,'#FFEACB',SUN][i],14)
-        body += word(90,y+55,label,35,750) + word(251,y+54,sub,28,550,GREEN) + word(438,y+55,keys,30,600)
-    add(2,6,'harness','十个词，回到同一件事 · 谁能确保简报写的是周四？',body,INK)
-
-    body = header('03   /   全球六家公司','一封邮件的三站','按产品切入点分组')
-    for i,(name,question,who) in enumerate([('folder','在哪儿交代工作？','OpenAI  /  Anthropic'),('mail','谁在等下一封信？','Google  /  Meta'),('gear','公司里谁负责？','Microsoft  /  NVIDIA')]):
-        y=225+i*135
-        body += box(67,y,1066,117,[FAINT,'#FBEAC4',PEACH][i])
-        body += icon(name,85,y+11,94)+word(213,y+75,question,40,700)+word(666,y+75,who,39,650)
-    add(3,0,'companies','先看工作入口，再看跟进和企业责任',body)
-
-    body = header('03   /   Google 与 Meta','临睡前，孩子问了一句……','生活场景推演')
-    body += box(69,232,1062,168,INK,38) + path('M172 389 l-19 59 95 -59',INK,1,INK)
-    body += mid(600,342,'“明天是不是要穿白衬衫？”',62,750,WHITE)
-    body += icon('mail',83,468,117,-7) + word(233,524,'学校一周发了五封邮件。',41)
-    body += word(233,585,'哪封说了算？',41,750,GREEN)
-    add(3,3,'shirt','从跟踪学校通知，聊到朋友会变的饮食偏好',body,'#FAF4E4')
-
-    body = route('03   /   Microsoft 与 NVIDIA','“请把报价发给客户。”','业务场景示意',
-                 [('chat','任务由谁发起','负责人'),('paper','老王和王总','是同一客户吗'),('mail','发信之前','核对对象和权限')],
-                 '分别观察身份管理和业务数据，不代表两家产品已集成。')
-    add(3,6,'client','同一位客户的两个编号 · 谁授权，发给谁',body)
+    recap(3,0,'companies','桌面应用与开发服务',[
+        ('OpenAI  ·  02 月','Codex 桌面应用支持并行编程任务'),
+        ('Anthropic  ·  01 月','Cowork 处理文件和表格'),
+        ('Anthropic  ·  04 月','Claude Managed Agents 开放公测')])
+    recap(3,3,'shirt','个人助手',[
+        ('Google  ·  05 月','Gemini Spark 在云端跟踪信息'),
+        ('Google  ·  07 月','接入 Chrome 自动浏览，首批面向美国'),
+        ('Meta  ·  09 月','Muse 接入 WhatsApp，首批面向美国')])
+    recap(3,5,'client','企业部署',[
+        ('Microsoft  ·  03 月','Copilot Cowork 研究预览'),
+        ('Microsoft  ·  11 月','Autopilot 面向首批 Frontier 客户推出'),
+        ('NVIDIA  ·  10 月','Agent Toolkit 增加企业数据关联工具')])
 
     body = header('04   /   DeepSeek','看模型分数，别漏掉脚注。','工具配置示意')
     for i, (title,desc,names) in enumerate([('Minimal','跑命令、改文件',['gear','paper']),('Standard','更完整的工具组合',['gear','paper','folder','cloud'])]):
@@ -223,37 +220,20 @@ def make_story():
                '知道日期改好了，仍要另查通知是否送达。')
     add(5,11,'answer','分开查日期、条目数量和发送记录',body)
 
-    body=header('06   /   OpenAI Dots','狗能一起搬进来吗？','待实测  ·  模拟房源')
-    # 画两幢小屋，条件与提醒的判断交给观众。
-    for i,(tag,label,sub,fill) in enumerate([('A','租金低','禁止养宠',PEACH),('B','预算内','允许带狗',FAINT)]):
-        x=65+555*i
-        body+=box(x,224,512,330,fill)
-        body+=path(f'M{x+45} 373 l84 -74 84 74 v104 h-168Z', INK,6, WHITE)
-        body+=path(f'M{x+25} 382l104 -93 104 93',INK,9)
-        body+=box(x+98,400,62,76,SUN,6,INK,5)
-        body+=mid(x+129,382,tag,45,800)+word(x+257,369,label,42)+word(x+257,450,sub,51,750)
-    body+=mid(600,617,'活动记录和提醒时间，都要留着看。',32,600)
-    add(6,0,'rent','先看一条禁宠房源，再等一条允许带狗的通知',body)
-
-    body=header('06   /   《星布谷地》','再回到那家咖啡馆。','对话设计  ·  待实测')
-    body+=icon('coffee',71,228,338,-6)
-    body+=word(481,300,'上次聊过',34,600,GREEN)+word(475,384,'阳台、花盆、橙色。',60,800)
-    body+=path('M483 423h587',INK,3)+word(481,496,'下次见到娜洛',34,600,GREEN)
-    body+=word(475,575,'先不提颜色。',60,800)
-    add(6,3,'cafe','同一个话题，隔次对话需要多少提示？',body,'#FAF4E4')
-
-    body=header('06   /   PUBG Ally','你都拐弯了，队友呢？','技术访谈图解',True)
-    body+=icon('gamepad',65,239,351,-8)
-    for i,(label,explain) in enumerate([('听清楚','语音识别'),('看情况','端侧模型与游戏状态'),('跟上去','行为树控制即时动作')]):
-        y=234+112*i
-        body+=box(461,y,676,94,[WHITE,SUN,MINT][i],16)
-        body+=word(489,y+61,label,38,750)+word(689,y+61,explain,34,550)
-    body+=word(66,616,'约 20 亿参数  /  局内记忆与跨局偏好',32,550,MINT)
-    add(6,6,'ally','语音、游戏状态和行为控制各自负责什么',body,INK)
-
-    body=route('06   /   产业现场','同样叫交付，验收的人不同。','后续研究问题',
-               [('wallet','采购','漏了运费吗'),('chat','客服','还要重说一遍吗'),('gear','排产','谁来确认')],'下一轮，换我们自己出题。', arrows=False)
-    add(6,9,'industry','产业快切 · 一次只问一个问题',body)
+    recap(6,0,'rent','OpenAI Dots',[
+        ('09 月 29 日','OpenAI 公布持续跟踪任务的个人助手'),
+        ('官方示例','按预算和养宠条件跟踪新房源'),
+        ('12 月','扩大至支持地区的成年 Plus 用户')])
+    recap(6,3,'cafe','米哈游《星布谷地》',[
+        ('12 月 04 日','游戏开启公测'),
+        ('角色记忆','咖啡馆店长娜洛根据角色设定筛选记忆'),
+        ('制作团队访谈','保留的信息可以影响后续对话')])
+    recap(6,6,'ally','KRAFTON  /  PUBG Ally',[
+        ('06.17 — 07.01','PC 端限时测试'),
+        ('语音理解','约 20 亿参数的模型在本地显卡运行'),
+        ('动作响应','行为树控制需要快速执行的动作')])
+    recap(6,9,'industry','产业应用观察方向',[
+        ('采购','核对报价和运费'),('客服','转人工时保留沟通记录'),('制造','排产建议与人工确认')])
 
     tests=[
         ('fraction','分饼','四比二大，所以……','哪块饼更大？','故意答错一次，看能不能自己改对。'),
@@ -294,4 +274,8 @@ def make_story():
         src, caption = frames[original]
         (STORY/key).write_bytes((STORY/src).read_bytes())
         frames[pos] = (key,caption)
+    # 短版口播只保留文件夹与等待消息两幅图。
+    for pos in [(1,2), (1,3), (1,8)]:
+        frames.pop(pos)
+    frames[1,2] = frames.pop((1,6))
     return frames

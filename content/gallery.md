@@ -2,6 +2,16 @@
 
 [打开图文对读页](reader.html) · 点击图名预览原图，点击标题查看来源。厂家演示与本片实测分开使用，发布前另核授权。
 
+## 第 06 章选片建议
+
+| 产品 | 已查看的画面 | 需要补的镜头 |
+|---|---|---|
+| Dots | 下方两张工作截图可展示左侧对话、右侧任务结果。 | [Activity 官方说明](https://openai.com/security-and-privacy/dots-privacy/)供核对。若讲找房，补录条件、后台记录和匹配提醒，或改讲截图中的工作任务。 |
+| 星布谷地 | 吧台图可见“今天喝点什么？”对话气泡。 | [三测体验视频](https://www.bilibili.com/video/BV1Jrhh6eEve/)供选片。讲记忆机制可引用访谈，展示效果需同一账号两次对话。 |
+| PUBG Ally | 42.1 公告图为宣传画。 | 优先看下方现场演示，另有 [CPC 产品介绍](https://www.youtube.com/watch?v=ukV-ZUJ1mTo)。保留一段连续的语音与反馈，标注演示版本。 |
+
+新增视频仅核对页面信息，未逐帧审看或确认授权。
+
 ## [OpenAI · Dots](https://openai.com/index/introducing-dots/)
 
 [反馈整理](https://images.ctfassets.net/kftzwdyauwt9/1xROyxcQu9wVqdHbbOjetz/4598e195e1e8acb11b66dd7f340fde12/introducing-dots-carousel-feedback.png) · [数据分析](https://images.ctfassets.net/kftzwdyauwt9/2ADI0hAjbA1bMau54PP90I/449d54baf7746f6f73a3c5fdfe5fecb3/introducing-dots-carousel-analysis.png) · [提案](https://images.ctfassets.net/kftzwdyauwt9/6FLrjxbFjTxYrhc6wKch43/85e34bf667a7837764568873e39a21b7/introducing-dots-carousel-proposal.png) · [内容制作](https://images.ctfassets.net/kftzwdyauwt9/2Fkq1Gdj9qCPROo9D0OcYV/b0f10d9782bad4c8fe13545441a38a30/introducing-dots-carousel-content.png) · [发布计划](https://images.ctfassets.net/kftzwdyauwt9/1NZB4F7BL01EyZAiEQdj12/40b5d5cc58214ea082c25d136fb08ebf/introducing-dots-carousel-launch.png) · [播放介绍](https://cdn.openai.com/ctf-cdn/dots/media/dots-intro-light-3748f20cb2d89530.mp4)

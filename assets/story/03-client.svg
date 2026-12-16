@@ -1,29 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
-<title>同一位客户的两个编号 · 谁授权，发给谁</title>
+<title>企业部署</title>
 <rect x="0" y="0" width="1200" height="675" rx="0" fill="#FAF9F6" stroke="none" stroke-width="3"/>
-<circle cx="75" cy="69" r="11" fill="#F47850"/><text x="102" y="79" fill="#206854" text-anchor="start" font-size="28" font-weight="650">03   /   Microsoft 与 NVIDIA</text><text x="64" y="173" fill="#123F38" text-anchor="start" font-size="62" font-weight="800">“请把报价发给客户。”</text><text x="1136" y="79" fill="#476A60" text-anchor="end" font-size="25" font-weight="500">业务场景示意</text><rect x="63" y="236" width="298" height="286" rx="26" fill="#E2F3E9" stroke="none" stroke-width="3"/><g transform="translate(161 253) rotate(0 51.0 51.0) scale(1.59375)"><g fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M19 24H50Q58 24 58 32V43Q58 50 51 50H48V58L37 50H25Q18 50 18 43Z" fill="#FFD16C"/>
-    <path d="M6 17Q6 9 14 9H38Q46 9 46 17V31Q46 39 38 39H25L13 48V39Q6 39 6 31Z" fill="#92DDC1"/>
-    <g fill="#123F38" stroke="none">
-      <circle cx="16" cy="24" r="2.5"/>
-      <circle cx="26" cy="24" r="2.5"/>
-      <circle cx="36" cy="24" r="2.5"/>
-    </g>
-  </g></g><text x="212" y="414" fill="#123F38" text-anchor="middle" font-size="39" font-weight="750">任务由谁发起</text><text x="212" y="475" fill="#123F38" text-anchor="middle" font-size="30" font-weight="500">负责人</text><path d="M379 379H431m-15 -13l15 13l-15 13" stroke="#206854" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="451" y="236" width="298" height="286" rx="26" fill="#FBEAC4" stroke="none" stroke-width="3"/><g transform="translate(549 253) rotate(0 51.0 51.0) scale(1.59375)"><g transform="translate(-2 -1)" fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M10 11Q10 6 15 6H39L51 18V53Q51 58 46 58H15Q10 58 10 53Z"/>
-    <path d="M39 6V15Q39 18 42 18H51Z" fill="#92DDC1"/>
-    <path d="M17 17H29M17 26H38M17 34H23M17 42H21" fill="none"/>
-    <path d="M17 21H29" stroke="#FFD16C" stroke-width="4"/>
-    <path d="M46 45L55 54Q58 57 55 59Q53 60 51 58L42 49Z" fill="#F47850"/>
-    <circle cx="39" cy="39" r="13" fill="#92DDC1"/>
-    <circle cx="39" cy="39" r="8" stroke="none"/>
-    <path d="M35 39L38 42L44 36" fill="none"/>
-  </g></g><text x="600" y="414" fill="#123F38" text-anchor="middle" font-size="39" font-weight="750">老王和王总</text><text x="600" y="475" fill="#123F38" text-anchor="middle" font-size="30" font-weight="500">是同一客户吗</text><path d="M767 379H819m-15 -13l15 13l-15 13" stroke="#206854" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="839" y="236" width="298" height="286" rx="26" fill="#FFE2D2" stroke="none" stroke-width="3"/><g transform="translate(937 253) rotate(0 51.0 51.0) scale(1.59375)"><g fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M6 24L28 8Q32 5 36 8L58 24V49Q58 55 52 55H12Q6 55 6 49Z" fill="#FFD16C"/>
-    <rect x="15" y="13" width="34" height="32" rx="3"/>
-    <path d="M23 21H41M23 28H34" fill="none"/>
-    <path d="M6 24L32 41L58 24V49Q58 55 52 55H12Q6 55 6 49Z" fill="#92DDC1"/>
-    <path d="M8 53L27 39Q32 35 37 39L56 53" fill="#92DDC1"/>
-    <circle cx="49" cy="13" r="7" fill="#F47850"/>
-  </g></g><text x="988" y="414" fill="#123F38" text-anchor="middle" font-size="39" font-weight="750">发信之前</text><text x="988" y="475" fill="#123F38" text-anchor="middle" font-size="30" font-weight="500">核对对象和权限</text><text x="600" y="605" fill="#206854" text-anchor="middle" font-size="34" font-weight="650">分别观察身份管理和业务数据，不代表两家产品已集成。</text>
+<circle cx="75" cy="69" r="11" fill="#F47850"/><text x="102" y="79" fill="#206854" text-anchor="start" font-size="28" font-weight="650">03   /   2026 年度盘点</text><text x="64" y="173" fill="#123F38" text-anchor="start" font-size="62" font-weight="800">企业部署</text><text x="1136" y="79" fill="#476A60" text-anchor="end" font-size="25" font-weight="500">公开资料</text><rect x="65" y="218" width="1070" height="110" rx="16" fill="#FFD16C" stroke="none" stroke-width="3"/><text x="90" y="287" fill="#123F38" text-anchor="start" font-size="32" font-weight="750">Microsoft  ·  03 月</text><text x="400" y="287" fill="#123F38" text-anchor="start" font-size="32" font-weight="550">Copilot Cowork 研究预览</text><rect x="65" y="349" width="1070" height="110" rx="16" fill="#FFFDF8" stroke="none" stroke-width="3"/><text x="90" y="418" fill="#123F38" text-anchor="start" font-size="32" font-weight="750">Microsoft  ·  11 月</text><text x="400" y="418" fill="#123F38" text-anchor="start" font-size="32" font-weight="550">Autopilot 面向首批 Frontier 客户推出</text><rect x="65" y="480" width="1070" height="110" rx="16" fill="#FFFDF8" stroke="none" stroke-width="3"/><text x="90" y="549" fill="#123F38" text-anchor="start" font-size="32" font-weight="750">NVIDIA  ·  10 月</text><text x="400" y="549" fill="#123F38" text-anchor="start" font-size="32" font-weight="550">Agent Toolkit 增加企业数据关联工具</text>
 </svg>
