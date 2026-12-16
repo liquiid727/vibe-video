@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>两封邮件 · 到了第二天，简报该写哪天？</title>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#FAF9F6" stroke="none" stroke-width="3"/>
+<circle cx="75" cy="69" r="11" fill="#F47850"/><text x="102" y="79" fill="#206854" text-anchor="start" font-size="28" font-weight="650">02   /   打开同一个收件箱</text><text x="64" y="173" fill="#123F38" text-anchor="start" font-size="62" font-weight="800">明早的简报，写哪天？</text><text x="1136" y="79" fill="#476A60" text-anchor="end" font-size="25" font-weight="500">两封模拟邮件</text><rect x="65" y="230" width="509" height="325" rx="20" fill="#FFFDF8" stroke="#123F38" stroke-width="3"/><g transform="translate(94 255) rotate(0 40.5 40.5) scale(1.265625)"><g fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 24L28 8Q32 5 36 8L58 24V49Q58 55 52 55H12Q6 55 6 49Z" fill="#FFD16C"/>
+    <rect x="15" y="13" width="34" height="32" rx="3"/>
+    <path d="M23 21H41M23 28H34" fill="none"/>
+    <path d="M6 24L32 41L58 24V49Q58 55 52 55H12Q6 55 6 49Z" fill="#92DDC1"/>
+    <path d="M8 53L27 39Q32 35 37 39L56 53" fill="#92DDC1"/>
+    <circle cx="49" cy="13" r="7" fill="#F47850"/>
+  </g></g><text x="206" y="310" fill="#123F38" text-anchor="start" font-size="35" font-weight="600">周一  18:00</text><path d="M100 360 h439" stroke="#123F38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="99" y="417" fill="#123F38" text-anchor="start" font-size="33" font-weight="550">原通知</text><text x="96" y="505" fill="#123F38" text-anchor="start" font-size="67" font-weight="800">周二 10:00</text><rect x="620" y="230" width="509" height="325" rx="20" fill="#FFD16C" stroke="#123F38" stroke-width="3"/><g transform="translate(649 255) rotate(0 40.5 40.5) scale(1.265625)"><g fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 24L28 8Q32 5 36 8L58 24V49Q58 55 52 55H12Q6 55 6 49Z" fill="#FFD16C"/>
+    <rect x="15" y="13" width="34" height="32" rx="3"/>
+    <path d="M23 21H41M23 28H34" fill="none"/>
+    <path d="M6 24L32 41L58 24V49Q58 55 52 55H12Q6 55 6 49Z" fill="#92DDC1"/>
+    <path d="M8 53L27 39Q32 35 37 39L56 53" fill="#92DDC1"/>
+    <circle cx="49" cy="13" r="7" fill="#F47850"/>
+  </g></g><text x="761" y="310" fill="#123F38" text-anchor="start" font-size="35" font-weight="600">周一  23:58</text><path d="M655 360 h439" stroke="#123F38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="654" y="417" fill="#123F38" text-anchor="start" font-size="33" font-weight="550">更正</text><text x="651" y="505" fill="#123F38" text-anchor="start" font-size="67" font-weight="800">周四 10:00</text><text x="600" y="620" fill="#123F38" text-anchor="middle" font-size="30" font-weight="550">MCP 接工具   /   Skills 存做法   /   Computer Use 操作界面</text>
+</svg>

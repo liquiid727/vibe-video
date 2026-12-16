@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>先看工作入口，再看跟进和企业责任</title>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#FAF9F6" stroke="none" stroke-width="3"/>
+<circle cx="75" cy="69" r="11" fill="#F47850"/><text x="102" y="79" fill="#206854" text-anchor="start" font-size="28" font-weight="650">03   /   全球六家公司</text><text x="64" y="173" fill="#123F38" text-anchor="start" font-size="62" font-weight="800">一封邮件的三站</text><text x="1136" y="79" fill="#476A60" text-anchor="end" font-size="25" font-weight="500">按产品切入点分组</text><rect x="67" y="225" width="1066" height="117" rx="22" fill="#E2F3E9" stroke="none" stroke-width="3"/><g transform="translate(85 236) rotate(0 47.0 47.0) scale(1.46875)"><g fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 49V17Q5 11 11 11H23L30 18H49Q54 18 54 23V49Q54 54 49 54H10Q5 54 5 49Z" fill="#FFD16C"/>
+    <g transform="rotate(7 36 27)">
+      <path d="M20 16H49V40H20Z"/>
+      <path d="M27 23H40"/>
+    </g>
+    <path d="M6 52L12 33Q13 29 18 29H55Q61 29 59 35L54 50Q53 54 48 54H10Q7 54 6 52Z" fill="#92DDC1"/>
+    <path d="M21 37H31" stroke="#FFFDF8" stroke-width="4"/>
+  </g></g><text x="213" y="300" fill="#123F38" text-anchor="start" font-size="40" font-weight="700">在哪儿交代工作？</text><text x="666" y="300" fill="#123F38" text-anchor="start" font-size="39" font-weight="650">OpenAI  /  Anthropic</text><rect x="67" y="360" width="1066" height="117" rx="22" fill="#FBEAC4" stroke="none" stroke-width="3"/><g transform="translate(85 371) rotate(0 47.0 47.0) scale(1.46875)"><g fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 24L28 8Q32 5 36 8L58 24V49Q58 55 52 55H12Q6 55 6 49Z" fill="#FFD16C"/>
+    <rect x="15" y="13" width="34" height="32" rx="3"/>
+    <path d="M23 21H41M23 28H34" fill="none"/>
+    <path d="M6 24L32 41L58 24V49Q58 55 52 55H12Q6 55 6 49Z" fill="#92DDC1"/>
+    <path d="M8 53L27 39Q32 35 37 39L56 53" fill="#92DDC1"/>
+    <circle cx="49" cy="13" r="7" fill="#F47850"/>
+  </g></g><text x="213" y="435" fill="#123F38" text-anchor="start" font-size="40" font-weight="700">谁在等下一封信？</text><text x="666" y="435" fill="#123F38" text-anchor="start" font-size="39" font-weight="650">Google  /  Meta</text><rect x="67" y="495" width="1066" height="117" rx="22" fill="#FFE2D2" stroke="none" stroke-width="3"/><g transform="translate(85 506) rotate(0 47.0 47.0) scale(1.46875)"><g fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M26.92 11.62L27.31 5.41L36.69 5.41L37.08 11.62A21 21 0 0 1 42.82 14.00L47.49 9.88L54.12 16.51L50.00 21.18A21 21 0 0 1 52.38 26.92L58.59 27.31L58.59 36.69L52.38 37.08A21 21 0 0 1 50.00 42.82L54.12 47.49L47.49 54.12L42.82 50.00A21 21 0 0 1 37.08 52.38L36.69 58.59L27.31 58.59L26.92 52.38A21 21 0 0 1 21.18 50.00L16.51 54.12L9.88 47.49L14.00 42.82A21 21 0 0 1 11.62 37.08L5.41 36.69L5.41 27.31L11.62 26.92A21 21 0 0 1 14.00 21.18L9.88 16.51L16.51 9.88L21.18 14.00A21 21 0 0 1 26.92 11.62Z" fill="#92DDC1"/>
+    <circle cx="32" cy="32" r="12" fill="#FFD16C"/>
+    <circle cx="32" cy="32" r="6.5"/>
+  </g></g><text x="213" y="570" fill="#123F38" text-anchor="start" font-size="40" font-weight="700">公司里谁负责？</text><text x="666" y="570" fill="#123F38" text-anchor="start" font-size="39" font-weight="650">Microsoft  /  NVIDIA</text>
+</svg>

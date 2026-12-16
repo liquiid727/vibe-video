@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>第 5 题 · 转个角度，看门口有没有被挡住。</title>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#FAF4E4" stroke="none" stroke-width="3"/>
+<circle cx="909" cy="334" r="211" fill="#92DDC1"/><g transform="translate(752 172) rotate(-7 159.0 159.0) scale(4.96875)"><g fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 54V59H23V54M41 54V59H46V54" fill="#123F38"/>
+    <rect x="13" y="5" width="38" height="51" rx="6" fill="#92DDC1"/>
+    <path d="M13 24H51M20 13V17M20 31V39" fill="none"/>
+    <g transform="rotate(11 37 38)">
+      <path d="M30 32H44V47H30Z" fill="#FFFDF8"/>
+      <path d="M34 41H39"/>
+      <circle cx="37" cy="32" r="3.5" fill="#F47850"/>
+    </g>
+    <path d="M33 12H43" stroke="#FFFDF8"/>
+  </g></g><circle cx="79" cy="84" r="12" fill="#F47850"/><text x="105" y="95" fill="#123F38" text-anchor="start" font-size="32" font-weight="600">T05   /   摆家电   ·   待实测</text><text x="62" y="265" fill="#123F38" text-anchor="start" font-size="53" font-weight="650">冰箱挪好了。</text><text x="61" y="377" fill="#123F38" text-anchor="start" font-size="71" font-weight="800">人还进得来吗？</text><path d="M70 445H641" stroke="#206854" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="66" y="535" fill="#206854" text-anchor="start" font-size="32" font-weight="550">转个角度，看门口有没有被挡住。</text>
+</svg>

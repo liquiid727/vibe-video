@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>同一个话题，隔次对话需要多少提示？</title>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#FAF4E4" stroke="none" stroke-width="3"/>
+<circle cx="75" cy="69" r="11" fill="#F47850"/><text x="102" y="79" fill="#206854" text-anchor="start" font-size="28" font-weight="650">06   /   《星布谷地》</text><text x="64" y="173" fill="#123F38" text-anchor="start" font-size="62" font-weight="800">再回到那家咖啡馆。</text><text x="1136" y="79" fill="#476A60" text-anchor="end" font-size="25" font-weight="500">对话设计  ·  待实测</text><g transform="translate(71 228) rotate(-6 169.0 169.0) scale(5.28125)"><g fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M46 27H51C63 27 62 43 46 43H42L43 37H47C54 37 55 32 50 32H46Z" fill="#92DDC1"/>
+    <path d="M10 25H47V34Q47 52 29 52Q10 52 10 34Z" fill="#92DDC1"/>
+    <ellipse cx="28.5" cy="25" rx="18.5" ry="5" fill="#FFD16C"/>
+    <path d="M17 35Q17 42 23 44" fill="none" stroke="#FFFDF8"/>
+    <path d="M6 52H54L49 57H12Z" fill="#F47850"/>
+    <path d="M20 15C15 11 24 9 20 6M33 15C28 11 37 9 33 6" fill="none"/>
+  </g></g><text x="481" y="300" fill="#206854" text-anchor="start" font-size="34" font-weight="600">上次聊过</text><text x="475" y="384" fill="#123F38" text-anchor="start" font-size="60" font-weight="800">阳台、花盆、橙色。</text><path d="M483 423h587" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="481" y="496" fill="#206854" text-anchor="start" font-size="34" font-weight="600">下次见到娜洛</text><text x="475" y="575" fill="#123F38" text-anchor="start" font-size="60" font-weight="800">先不提颜色。</text>
+</svg>

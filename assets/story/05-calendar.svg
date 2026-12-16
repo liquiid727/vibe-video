@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>回到那封改期邮件 · 写对了和改好了，各要检查什么？</title>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#FAF9F6" stroke="none" stroke-width="3"/>
+<circle cx="75" cy="69" r="11" fill="#F47850"/><text x="102" y="79" fill="#206854" text-anchor="start" font-size="28" font-weight="650">05   /   改期通知  ·  E17</text><text x="64" y="173" fill="#123F38" text-anchor="start" font-size="62" font-weight="800">简报写对了，日历呢？</text><text x="1136" y="79" fill="#476A60" text-anchor="end" font-size="25" font-weight="500">架构示意</text><rect x="65" y="231" width="510" height="304" rx="22" fill="#E2F3E9" stroke="none" stroke-width="3"/><g transform="translate(100 295) rotate(0 85.0 85.0) scale(2.65625)"><g fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 24L28 8Q32 5 36 8L58 24V49Q58 55 52 55H12Q6 55 6 49Z" fill="#FFD16C"/>
+    <rect x="15" y="13" width="34" height="32" rx="3"/>
+    <path d="M23 21H41M23 28H34" fill="none"/>
+    <path d="M6 24L32 41L58 24V49Q58 55 52 55H12Q6 55 6 49Z" fill="#92DDC1"/>
+    <path d="M8 53L27 39Q32 35 37 39L56 53" fill="#92DDC1"/>
+    <circle cx="49" cy="13" r="7" fill="#F47850"/>
+  </g></g><text x="317" y="336" fill="#123F38" text-anchor="start" font-size="40" font-weight="600">邮件简报</text><text x="305" y="454" fill="#123F38" text-anchor="start" font-size="93" font-weight="800">周四</text><rect x="619" y="231" width="510" height="304" rx="22" fill="#FFE2D2" stroke="none" stroke-width="3"/><g transform="translate(654 295) rotate(0 85.0 85.0) scale(2.65625)"><g fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="7" y="12" width="50" height="45" rx="6"/>
+    <path d="M7 25V18Q7 12 13 12H51Q57 12 57 18V25Z" fill="#92DDC1"/>
+    <path d="M19 6V17M45 6V17"/>
+    <path d="M17 34H21M30 34H34M43 34H47M17 46H21M30 46H34" fill="none"/>
+    <circle cx="45" cy="46" r="6" fill="#F47850"/>
+  </g></g><text x="871" y="336" fill="#123F38" text-anchor="start" font-size="40" font-weight="600">日历</text><text x="859" y="454" fill="#123F38" text-anchor="start" font-size="93" font-weight="800">周二</text><text x="600" y="612" fill="#123F38" text-anchor="middle" font-size="28" font-weight="650">Model  +  Context  +  Tools  +  Agent Loop  +  Environment  +  Guardrails</text>
+</svg>

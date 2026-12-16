@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>第 6 题 · 视频、分镜、文案，逐句对选品表。</title>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#FAF9F6" stroke="none" stroke-width="3"/>
+<circle cx="909" cy="334" r="211" fill="#FFE2D2"/><g transform="translate(752 172) rotate(7 159.0 159.0) scale(4.96875)"><g fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M23 53L10 27L31 11L40 20" fill="none" stroke-width="7"/>
+    <path d="M23 53L10 27L31 11L40 20" fill="none" stroke="#92DDC1"/>
+    <circle cx="10" cy="27" r="5" fill="#FFD16C"/>
+    <circle cx="31" cy="11" r="4" fill="#F47850"/>
+    <path d="M10 58Q11 50 18 50H28Q35 50 36 58Z" fill="#92DDC1"/>
+    <g transform="translate(-1 0) rotate(-32 43 25)">
+      <circle cx="43" cy="32" r="6" fill="#FFD16C"/>
+      <path d="M30 31L34 21Q36 16 43 16Q50 16 52 21L56 31Z" fill="#FFFDF8"/>
+      <path d="M33 25H53" stroke="#F47850"/>
+      <path d="M35 39L33 43M43 42V46M50 38L51 41" fill="none"/>
+    </g>
+  </g></g><circle cx="79" cy="84" r="12" fill="#F47850"/><text x="105" y="95" fill="#123F38" text-anchor="start" font-size="32" font-weight="600">T06   /   拍短片   ·   待实测</text><text x="62" y="265" fill="#123F38" text-anchor="start" font-size="53" font-weight="650">十五秒种草。</text><text x="61" y="377" fill="#123F38" text-anchor="start" font-size="71" font-weight="800">经得起核对吗？</text><path d="M70 445H641" stroke="#206854" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="66" y="535" fill="#206854" text-anchor="start" font-size="32" font-weight="550">视频、分镜、文案，逐句对选品表。</text>
+</svg>

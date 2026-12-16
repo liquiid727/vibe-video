@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>材料、偏好、进度，分别承担什么职责</title>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#FAF9F6" stroke="none" stroke-width="3"/>
+<circle cx="75" cy="69" r="11" fill="#F47850"/><text x="102" y="79" fill="#206854" text-anchor="start" font-size="28" font-weight="650">02   /   谁在值班？</text><text x="64" y="173" fill="#123F38" text-anchor="start" font-size="62" font-weight="800">一封邮件，三种“记住”</text><text x="1136" y="79" fill="#476A60" text-anchor="end" font-size="25" font-weight="500">举例说明</text><rect x="63" y="236" width="298" height="286" rx="26" fill="#E2F3E9" stroke="none" stroke-width="3"/><g transform="translate(161 253) rotate(0 51.0 51.0) scale(1.59375)"><g fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 24L28 8Q32 5 36 8L58 24V49Q58 55 52 55H12Q6 55 6 49Z" fill="#FFD16C"/>
+    <rect x="15" y="13" width="34" height="32" rx="3"/>
+    <path d="M23 21H41M23 28H34" fill="none"/>
+    <path d="M6 24L32 41L58 24V49Q58 55 52 55H12Q6 55 6 49Z" fill="#92DDC1"/>
+    <path d="M8 53L27 39Q32 35 37 39L56 53" fill="#92DDC1"/>
+    <circle cx="49" cy="13" r="7" fill="#F47850"/>
+  </g></g><text x="212" y="414" fill="#123F38" text-anchor="middle" font-size="39" font-weight="750">上下文</text><text x="212" y="475" fill="#123F38" text-anchor="middle" font-size="30" font-weight="500">原信和更正</text><rect x="451" y="236" width="298" height="286" rx="26" fill="#FBEAC4" stroke="none" stroke-width="3"/><g transform="translate(549 253) rotate(0 51.0 51.0) scale(1.59375)"><g fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19 24H50Q58 24 58 32V43Q58 50 51 50H48V58L37 50H25Q18 50 18 43Z" fill="#FFD16C"/>
+    <path d="M6 17Q6 9 14 9H38Q46 9 46 17V31Q46 39 38 39H25L13 48V39Q6 39 6 31Z" fill="#92DDC1"/>
+    <g fill="#123F38" stroke="none">
+      <circle cx="16" cy="24" r="2.5"/>
+      <circle cx="26" cy="24" r="2.5"/>
+      <circle cx="36" cy="24" r="2.5"/>
+    </g>
+  </g></g><text x="600" y="414" fill="#123F38" text-anchor="middle" font-size="39" font-weight="750">长期记忆</text><text x="600" y="475" fill="#123F38" text-anchor="middle" font-size="30" font-weight="500">简报别写客套话</text><rect x="839" y="236" width="298" height="286" rx="26" fill="#FFE2D2" stroke="none" stroke-width="3"/><g transform="translate(937 253) rotate(0 51.0 51.0) scale(1.59375)"><g fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 34L14 25L25 36L48 11L58 20L25 55Z" fill="#92DDC1"/>
+    <path d="M23 8V18M18 13H28M49 40V50M44 45H54" fill="none"/>
+    <path d="M16 8L19 10M53 37L56 34" fill="none" stroke="#F47850"/>
+  </g></g><text x="988" y="414" fill="#123F38" text-anchor="middle" font-size="39" font-weight="750">任务进度</text><text x="988" y="475" fill="#123F38" text-anchor="middle" font-size="30" font-weight="500">读到第几封</text><text x="600" y="605" fill="#206854" text-anchor="middle" font-size="34" font-weight="650">收到新邮件，再找回原来的任务。</text>
+</svg>

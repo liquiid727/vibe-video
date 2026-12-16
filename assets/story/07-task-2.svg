@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>第 2 题 · 从研究图谱回到论文第五页。</title>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#FAF9F6" stroke="none" stroke-width="3"/>
+<circle cx="909" cy="334" r="211" fill="#92DDC1"/><g transform="translate(752 172) rotate(7 159.0 159.0) scale(4.96875)"><g transform="translate(-2 -1)" fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 11Q10 6 15 6H39L51 18V53Q51 58 46 58H15Q10 58 10 53Z"/>
+    <path d="M39 6V15Q39 18 42 18H51Z" fill="#92DDC1"/>
+    <path d="M17 17H29M17 26H38M17 34H23M17 42H21" fill="none"/>
+    <path d="M17 21H29" stroke="#FFD16C" stroke-width="4"/>
+    <path d="M46 45L55 54Q58 57 55 59Q53 60 51 58L42 49Z" fill="#F47850"/>
+    <circle cx="39" cy="39" r="13" fill="#92DDC1"/>
+    <circle cx="39" cy="39" r="8" stroke="none"/>
+    <path d="M35 39L38 42L44 36" fill="none"/>
+  </g></g><circle cx="79" cy="84" r="12" fill="#F47850"/><text x="105" y="95" fill="#123F38" text-anchor="start" font-size="32" font-weight="600">T02   /   读论文   ·   待实测</text><text x="62" y="265" fill="#123F38" text-anchor="start" font-size="53" font-weight="650">组会上，最怕听见</text><text x="61" y="377" fill="#123F38" text-anchor="start" font-size="71" font-weight="800">“哪一页？”</text><path d="M70 445H641" stroke="#206854" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="66" y="535" fill="#206854" text-anchor="start" font-size="32" font-weight="550">从研究图谱回到论文第五页。</text>
+</svg>

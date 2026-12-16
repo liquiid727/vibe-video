@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>合上电脑，回到那封周二改周四的邮件</title>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#FAF4E4" stroke="none" stroke-width="3"/>
+<circle cx="904" cy="332" r="248" fill="#FFD16C"/><g transform="translate(642 89) rotate(0 257.5 257.5) scale(1.0729166666666667)"><g fill="#F47850" stroke="#123F38" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="239" cy="427" rx="211" ry="22" fill="#123F38" opacity=".12" stroke="none"/>
+    <path d="M375 45C319 14 269 71 299 123C324 167 389 165 407 114Q367 131 346 98Q325 62 375 45Z" fill="#FFD16C"/>
+    <path d="M396 43Q400 65 416 68Q401 70 395 89Q391 71 375 67Q391 64 396 43ZM204 36Q208 53 222 57Q208 58 204 76Q200 61 186 56Q201 53 204 36Z" fill="#92DDC1" stroke-width="6"/>
+    <circle cx="438" cy="93" r="7" fill="#FFD16C" stroke="none"/>
+    <circle cx="275" cy="52" r="7" fill="#F47850" stroke="none"/>
+    <circle cx="153" cy="100" r="6" fill="#FFD16C" stroke="none"/>
+    <g transform="translate(4 -4)">
+      <path d="M387 291Q329 283 330 240Q349 234 372 245Q356 225 376 198Q403 200 407 236Q428 215 450 223Q451 257 410 287Z"/>
+      <path d="M387 263L378 234M407 259L425 241" fill="none" stroke-width="6"/>
+      <path d="M207 387Q224 204 320 294Q343 347 370 273Q394 254 422 276Q460 378 341 396Z" fill="#DF523A"/>
+      <path d="M366 294Q396 287 427 308M353 320Q396 323 416 354M327 329Q360 349 370 385" fill="none"/>
+    </g>
+    <path d="M157 358Q163 266 255 249Q349 258 368 372L293 395H149Z"/>
+    <path d="M231 347L314 315L300 275" fill="none" stroke-width="20"/>
+    <path d="M231 347L314 315L300 275" fill="none" stroke="#92DDC1" stroke-width="8"/>
+    <g transform="translate(-53 55) rotate(-15 234 206)">
+      <path d="M215 120Q160 21 113 102C97 131 109 146 118 147M238 114C240 45 293 39 313 63C331 83 323 95 312 95" fill="none"/>
+      <circle cx="118" cy="147" r="9" fill="#FFD16C" stroke-width="7"/>
+      <circle cx="312" cy="95" r="9" fill="#FFD16C" stroke-width="7"/>
+    <path d="M132 208C132 152 172 113 229 107Q236 88 242 93Q250 96 254 108C308 107 349 151 350 207C382 257 351 305 302 311C257 319 182 320 150 301Q100 276 132 208Z"/>
+    <path d="M142 262Q164 297 237 294Q333 299 347 253C352 292 315 306 287 308L196 308Q152 304 142 262Z" fill="#DF523A" stroke="none"/>
+    <path d="M149 187Q160 151 189 139" fill="none" stroke="#FFB077" stroke-width="12"/>
+    <path d="M199 134L202 133" stroke="#FFDFAB" stroke-width="10"/>
+    <g fill="#DF523A" stroke="none">
+      <circle cx="278" cy="144" r="5.5"/><circle cx="292" cy="151" r="4.5"/><circle cx="275" cy="159" r="3.5"/>
+      <ellipse cx="156" cy="248" rx="18" ry="10" transform="rotate(-13 156 248)"/>
+      <ellipse cx="320" cy="248" rx="18" ry="10" transform="rotate(13 320 248)"/>
+    </g>
+    <path d="M151 246L148 252M161 244L158 250M313 245L317 251M324 246L328 252" stroke="#FFD16C" stroke-width="4"/>
+      <path d="M162 205Q185 238 213 208M256 207Q281 236 309 205" stroke-width="10" fill="none"/>
+      <path d="M170 182Q183 179 198 188M269 183Q282 174 297 181" stroke-width="6" fill="none"/>
+      <path d="M216 234Q232 250 249 234" fill="none" stroke-width="7"/>
+      <path d="M175 220L168 228M291 220L298 228" fill="none" stroke-width="6"/>
+    </g>
+    <path d="M45 400Q41 387 61 385H407Q425 386 420 400Z" fill="#92DDC1"/>
+    <path d="M30 401H439Q433 428 409 428H57Q33 428 30 401Z" fill="#FFFDF8"/>
+    <path d="M195 402H271Q266 414 259 414H207Q201 414 195 402Z" fill="#123F38" stroke-width="5"/>
+    <path d="M356 415H392" stroke-width="7"/>
+    <circle cx="78" cy="415" r="4" fill="#43B99D" stroke="none"/>
+    <circle cx="94" cy="415" r="4" fill="#43B99D" stroke="none"/>
+    <path d="M110 338Q112 323 155 336L212 364L188 385H121Z" fill="#DF523A"/>
+    <path d="M128 361C120 300 45 301 15 338Q37 355 70 344Q43 356 35 371C55 397 136 394 128 361Z"/>
+    <path d="M46 329Q62 320 78 324" fill="none" stroke="#FFBA85" stroke-width="8"/>
+    <path d="M276 352C281 403 175 395 157 363Q178 344 204 349Q191 339 180 316C209 301 270 303 276 352Z"/>
+    <path d="M206 321Q228 317 246 328" fill="none" stroke="#FFBA85" stroke-width="8"/>
+    <path d="M212 288C251 283 277 217 308 237C348 268 284 316 212 288Z" fill="#BCF0DD" stroke-width="6"/>
+    <path d="M291 247Q307 242 310 257" fill="none" stroke="#FFFDF8" stroke-width="7"/>
+    <circle cx="325" cy="199" r="11" fill="#BCF0DD" stroke-width="5"/>
+    <circle cx="352" cy="175" r="6" fill="#BCF0DD" stroke-width="4"/>
+    <g transform="translate(281 318) rotate(-10) scale(0.92)">
+      <rect x="0" y="0" width="75" height="69" rx="9" fill="#FFFDF8" stroke-width="7"/>
+      <path d="M4 17H71V10Q71 3 66 3H9Q4 3 4 9Z" fill="#92DDC1" stroke="none"/>
+      <path d="M32 -8H43V10H32Z" fill="#FFD16C" stroke-width="5"/>
+      <circle cx="23" cy="39" r="9" stroke-width="4.5"/>
+      <path d="M13 56Q21 43 33 56M43 37H60M43 49H54" stroke-width="5.5" fill="none"/>
+    </g>
+  </g></g><circle cx="80" cy="91" r="12" fill="#F47850"/><text x="110" y="102" fill="#123F38" text-anchor="start" font-size="34" font-weight="700">2027   /   明年见</text><text x="63" y="269" fill="#123F38" text-anchor="start" font-size="79" font-weight="750">周二早上，</text><text x="58" y="382" fill="#123F38" text-anchor="start" font-size="87" font-weight="800">多睡一会儿。</text><path d="M76 423Q294 406 572 421" stroke="#F47850" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="68" y="553" fill="#206854" text-anchor="start" font-size="37" font-weight="550">同样的六道题，明年再试。</text>
+</svg>

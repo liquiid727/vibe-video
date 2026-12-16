@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>第 4 题 · 同金额看交易号，别忘了退款。</title>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#FAF9F6" stroke="none" stroke-width="3"/>
+<circle cx="909" cy="334" r="211" fill="#FFD16C"/><g transform="translate(752 172) rotate(7 159.0 159.0) scale(4.96875)"><g fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 28V20Q7 15 13 14L46 7Q51 6 51 11V28Z" fill="#92DDC1"/>
+    <g transform="rotate(-18 34 20)">
+      <rect x="19" y="10" width="36" height="23" rx="2" fill="#FFD16C"/>
+      <circle cx="37" cy="21" r="5" fill="#F47850"/>
+    </g>
+    <path d="M7 20Q7 25 13 25H50Q56 25 56 31V49Q56 56 49 56H14Q7 56 7 49Z" fill="#F47850"/>
+    <path d="M16 33H26" stroke="#FFFDF8"/>
+    <path d="M58 34H44A7 7 0 0 0 44 48H58Z" fill="#FFD16C"/>
+    <circle cx="45" cy="41" r="2.5" fill="#123F38" stroke="none"/>
+  </g></g><circle cx="79" cy="84" r="12" fill="#F47850"/><text x="105" y="95" fill="#123F38" text-anchor="start" font-size="32" font-weight="600">T04   /   查账单   ·   待实测</text><text x="62" y="265" fill="#123F38" text-anchor="start" font-size="53" font-weight="650">地铁坐了两次，</text><text x="61" y="377" fill="#123F38" text-anchor="start" font-size="71" font-weight="800">午饭吃了几顿？</text><path d="M70 445H641" stroke="#206854" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="66" y="535" fill="#206854" text-anchor="start" font-size="32" font-weight="550">同金额看交易号，别忘了退款。</text>
+</svg>

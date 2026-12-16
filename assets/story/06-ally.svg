@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>语音、游戏状态和行为控制各自负责什么</title>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#123F38" stroke="none" stroke-width="3"/>
+<circle cx="75" cy="69" r="11" fill="#F47850"/><text x="102" y="79" fill="#92DDC1" text-anchor="start" font-size="28" font-weight="650">06   /   PUBG Ally</text><text x="64" y="173" fill="#FFFDF8" text-anchor="start" font-size="62" font-weight="800">你都拐弯了，队友呢？</text><text x="1136" y="79" fill="#92DDC1" text-anchor="end" font-size="25" font-weight="500">技术访谈图解</text><g transform="translate(65 239) rotate(-8 175.5 175.5) scale(5.484375)"><g transform="translate(0 -2)" fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 15H44Q54 15 56 26L60 42C62 53 53 57 46 49L39 42H25L18 49C11 57 2 53 4 42L8 26Q10 15 20 15Z" fill="#92DDC1"/>
+    <path d="M16 23H22V27H26V33H22V37H16V33H12V27H16Z"/>
+    <circle cx="41" cy="33" r="4" fill="#FFD16C"/>
+    <circle cx="49" cy="26" r="4" fill="#F47850"/>
+    <path d="M29 21H35"/>
+  </g></g><rect x="461" y="234" width="676" height="94" rx="16" fill="#FFFDF8" stroke="none" stroke-width="3"/><text x="489" y="295" fill="#123F38" text-anchor="start" font-size="38" font-weight="750">听清楚</text><text x="689" y="295" fill="#123F38" text-anchor="start" font-size="34" font-weight="550">语音识别</text><rect x="461" y="346" width="676" height="94" rx="16" fill="#FFD16C" stroke="none" stroke-width="3"/><text x="489" y="407" fill="#123F38" text-anchor="start" font-size="38" font-weight="750">看情况</text><text x="689" y="407" fill="#123F38" text-anchor="start" font-size="34" font-weight="550">端侧模型与游戏状态</text><rect x="461" y="458" width="676" height="94" rx="16" fill="#92DDC1" stroke="none" stroke-width="3"/><text x="489" y="519" fill="#123F38" text-anchor="start" font-size="38" font-weight="750">跟上去</text><text x="689" y="519" fill="#123F38" text-anchor="start" font-size="34" font-weight="550">行为树控制即时动作</text><text x="66" y="616" fill="#92DDC1" text-anchor="start" font-size="32" font-weight="550">约 20 亿参数  /  局内记忆与跨局偏好</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>第 3 题 · 在图表里把第四季度改到 480 单。</title>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#FAF4E4" stroke="none" stroke-width="3"/>
+<circle cx="909" cy="334" r="211" fill="#FFE2D2"/><g transform="translate(752 172) rotate(-7 159.0 159.0) scale(4.96875)"><g fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 42V50L20 59M32 50L44 59" fill="none"/>
+    <rect x="9" y="13" width="46" height="32" rx="2"/>
+    <path d="M16 37V31H22V37Z" fill="#92DDC1"/>
+    <path d="M29 37V26H35V37Z" fill="#FFD16C"/>
+    <path d="M42 37V20H48V37Z" fill="#F47850"/>
+    <rect x="5" y="7" width="54" height="8" rx="3" fill="#92DDC1"/>
+    <path d="M7 45H57"/>
+  </g></g><circle cx="79" cy="84" r="12" fill="#F47850"/><text x="105" y="95" fill="#123F38" text-anchor="start" font-size="32" font-weight="600">T03   /   做汇报   ·   待实测</text><text x="62" y="265" fill="#123F38" text-anchor="start" font-size="53" font-weight="650">整体挺好。</text><text x="61" y="377" fill="#123F38" text-anchor="start" font-size="71" font-weight="800">就改一个数。</text><path d="M70 445H641" stroke="#206854" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="66" y="535" fill="#206854" text-anchor="start" font-size="32" font-weight="550">在图表里把第四季度改到 480 单。</text>
+</svg>

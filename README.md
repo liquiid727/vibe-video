@@ -4,7 +4,7 @@
 
 从三月深圳排队装“龙虾”切入，回看 2026 年的产品、工程和产业变化。九章，约 25 分钟。资料截至 2026 年 12 月 16 日，实测及拍摄尚未进行。
 
-[读策划案](flow.md) · [读完整试读稿](content/narration.md) · [查来源](content/sources.csv) · [看视觉与分镜](DESIGN.md)
+[打开图文对读页](content/reader.html) · [看带语气的口播稿](content/narration.md) · [只读台词](content/voice.md) · [读策划案](flow.md) · [查来源](content/sources.csv) · [看视觉与分镜](DESIGN.md)
 
 | 正片 | 内容 |
 |---|---|
@@ -16,9 +16,17 @@
 | 07 | [许愿式生产力测试](content/benchmark/briefs.md) · [三家六题记录表](content/benchmark/runs.csv) |
 | 08 | [2027 展望](content/outlook.md) |
 
+## 看图排练
+
+![图文对读页预览](previews/reader.png)
+
+下载或在本地打开 [reader.html](content/reader.html)，单个文件就能离线试读。左右键换段，空格向后，点图放大。排练时开提示看语气和停顿，录制时可关掉。点章节目录跳到第 05 章，试试在“再点一次，还是先查一眼”时停两秒再换图。
+
+[32 幅配图总览](previews/storyboard.png) · [取用 SVG](assets/story/) · [18 枚透明图标](assets/story/icons/README.md) · [开场到片尾的语气和分镜](DESIGN.md)
+
 ## 修改与试读
 
-改稿时直接编辑上表中的分章文件。通常用引用段落写口播，第 04 章读分镜表中栏，第 07 章读开场和每题的“录屏前导”。回到仓库根目录运行 `python3 content/compile.py`，可重新生成连读稿和来源表，并检查时间码、文件引用和测试材料。连读稿内的实测留白要等录屏后再填。
+改稿时直接编辑上表中的分章文件。通常用引用段落写口播，第 04 章读分镜表中栏，第 07 章读开场和每题的“录屏前导”。回到仓库根目录运行 `python3 content/compile.py`，会生成图文稿、纯口播、离线对读页、插图和来源表，并检查时间码、本地引用和测试材料。表演提示写在台词开头的【】里，重音用 Markdown 加粗。增删口播段时，在 [story.py](content/story.py) 同步调整配图的章号和段号，均从 0 起算。第 07 章的实测留白等录屏后再填。
 
 ## 原始素材与历史实验
 

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>暂停两秒 · 网络断了，你会怎么做？</title>
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#FAF4E4" stroke="none" stroke-width="3"/>
+<circle cx="75" cy="69" r="11" fill="#F47850"/><text x="102" y="79" fill="#206854" text-anchor="start" font-size="28" font-weight="650">05   /   E17  ·  模拟断网</text><text x="64" y="173" fill="#123F38" text-anchor="start" font-size="62" font-weight="800">没有收到“修改成功”。</text><text x="1136" y="79" fill="#476A60" text-anchor="end" font-size="25" font-weight="500">请先选，再揭晓</text><g transform="translate(487 203) rotate(0 113.0 113.0) scale(3.53125)"><g fill="#FFFDF8" stroke="#123F38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="12" y="9" width="15" height="46" rx="5" fill="#FFD16C"/>
+    <rect x="37" y="9" width="15" height="46" rx="5" fill="#FFD16C"/>
+    <path d="M18 16V23M43 16V23" stroke="#FFFDF8"/>
+  </g></g><rect x="65" y="471" width="512" height="130" rx="22" fill="#FFFDF8" stroke="#123F38" stroke-width="4"/><text x="321" y="555" fill="#123F38" text-anchor="middle" font-size="49" font-weight="750">A    再点一次</text><rect x="620" y="471" width="512" height="130" rx="22" fill="#FFFDF8" stroke="#123F38" stroke-width="4"/><text x="876" y="555" fill="#123F38" text-anchor="middle" font-size="49" font-weight="750">B    先查一眼</text>
+</svg>

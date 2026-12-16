@@ -3,6 +3,9 @@ import csv
 import re
 from pathlib import Path
 
+from reader import render_reader
+from story import make_story
+
 BASE = Path(__file__).resolve().parent
 ROOT = BASE.parent
 AS_OF = "2026-12-16"
@@ -108,9 +111,12 @@ def main():
     narration = [
         "# 关掉对话框以后，AI 还在做什么？",
         f"[2026 Agent 技术年度回顾与 2027 展望](../flow.md) · 主持人连读稿 · {AS_OF}",
-        "各章时间为剪辑预算。方括号为制作提示，无需读出。案例里的待试动作和第 07 章的实测结果，"
+        "[看图排练](reader.html) · [无提示纯口播](voice.md) · [图标](../assets/story/icons/README.md)\n\n【】内是表演提示，加粗处稍重读。方括号里的制作备注不用念。各章时间为剪辑预算。案例和第 07 章的实测结果，"
         "须在取得真实素材后更新。点击每章标题可以回查画面建议和证据。",
     ]
+    frames = make_story()
+    used = set()
+    clean = narration[:2] + ["纯口播版。第 07 章仅含题目前导，录制后补实测结果。"]
     sources = {}
     for i, (start, end, num, title, path) in enumerate(schedule):
         assert int(num) == i
@@ -125,12 +131,33 @@ def main():
         spoken = spoken_lines(num, text)
         assert spoken, num
         narration.append(f"## {num}　[{title}]({path}.md)　{start}–{end}")
-        narration.extend(spoken)
-        print(num, title, sum(len(line) for line in spoken if not line.startswith("**[")), "字符")
-
+        clean.append(narration[-1])
+        length, index = 0, 0
+        for line in spoken:
+            if line.startswith("**["):
+                narration.append(line)
+                continue
+            if (i, index) in frames:
+                filename, caption = frames[i, index]
+                narration.append(f"![{caption}](../assets/story/{filename})")
+                used.add((i, index))
+            cue = re.match(r"^【[^】]+】", line)
+            if cue:
+                narration.append(cue[0])
+                line = line[cue.end():].lstrip()
+            assert line and "【" not in line, line
+            narration.append(line)
+            clean.append(line.replace("**", ""))
+            length += len(clean[-1])
+            index += 1
+        print(num, title, length, "字符")
+    assert set(frames) == used, set(frames) - used
+    print(len(used), "张插图，", sum(p.startswith("【") for p in narration), "条表演提示。")
     check_benchmark()
     output = BASE / "narration.md"
     draft = "\n\n".join(narration) + "\n"
+    (BASE / "voice.md").write_text("\n\n".join(clean) + "\n")
+    render_reader(draft, BASE / "reader.html")
     check_links(output, draft)
     for path in [ROOT / name for name in ("flow.md", "README.md", "DESIGN.md",
                                           "references/pilot-design.md", "pilot/README.md")] + list(BASE.rglob("*.md")):
