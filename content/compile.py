@@ -3,7 +3,7 @@ import csv
 import re
 from pathlib import Path
 
-from reader import render_reader
+from reader import render_reader, NEWS
 from story import make_story
 
 BASE = Path(__file__).resolve().parent
@@ -140,6 +140,12 @@ def main():
             if (i, index) in frames:
                 filename, caption = frames[i, index]
                 narration.append(f"![{caption}](../assets/story/{filename})")
+                if filename in NEWS:
+                    photo_title, credit, href, photo = NEWS[filename]
+                    narration.append(f"[现场照 · {photo_title} · {credit}]({href}) · [查看原图]({photo})")
+                    _, nums = sources.setdefault(href, (credit, []))
+                    if num not in nums:
+                        nums.append(num)
                 used.add((i, index))
             cue = re.match(r"^【[^】]+】", line)
             if cue:

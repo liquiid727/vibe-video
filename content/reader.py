@@ -1,9 +1,18 @@
 """把分章口播、表演提示和自制插图排成可离线使用的对读台本。"""
 import base64
+import json
 from html import escape
 from pathlib import Path
 import re
 
+
+# 图片按报道原址加载，离线保留本地插画。
+NEWS = {
+    '00-open.svg': ('深圳腾讯大厦前的长队 · 3 月 6 日','深圳特区报 · 3 月 9 日','https://pub.timedg.com/s/2026-03/09/AP69ae8a53e4b0a0e2a292df70.html','https://pub.timedg.com//images/202603/09/69ae8a53e4b0a0e20db7957f.jpeg'),
+    '01-desk.svg': ('市民带电脑到安装现场 · 3 月 6 日','深圳特区报 · 3 月 9 日','https://pub.timedg.com/s/2026-03/09/AP69ae8a53e4b0a0e2a292df70.html','https://pub.timedg.com//images/202603/09/69ae8a53e4b0a0e20db79581.jpeg'),
+    '06-factory.svg': ('南钢智慧运营中心','华为供图 · 10 月 27 日发布','https://www.huawei.com/cn/news/2026/10/nisco-yuanye-steelmodel','https://www-file.huawei.com/dam/asset/view/261027-02.jpg'),
+    '08-queue.svg': ('回到深圳安装桌旁 · 3 月 6 日','深圳特区报 · 3 月 9 日','https://pub.timedg.com/s/2026-03/09/AP69ae8a53e4b0a0e2a292df70.html','https://pub.timedg.com//images/202603/09/69ae8a53e4b0a0e20db79583.jpeg'),
+}
 
 CHAPTER = re.compile(r"## (\d{2})\s+\[([^\]]+)\]\([^)]+\)\s+(\d\d:\d\d–\d\d:\d\d)")
 PICTURE = re.compile(r"!\[([^\]]*)\]\(([^)]+\.svg)\)")
@@ -36,6 +45,8 @@ def render_reader(md: str, dest: Path) -> None:
             continue
         if not chapters:
             continue
+        if part.startswith("[现场照 · "):
+            continue
         picture = PICTURE.fullmatch(part)
         direction = DIRECTION.fullmatch(part)
         note = PRODUCTION.fullmatch(part)
@@ -65,6 +76,7 @@ def render_reader(md: str, dest: Path) -> None:
     if hints:
         lines[-1]["after"] = "".join(hints)
 
+    news = {i: NEWS[path.name] for path,(i,_) in pictures.items() if path.name in NEWS}
     options = "".join(
         f'<option value="{start}" data-no="{num}" data-title="{title}" data-time="{times}">'
         f'{num}　{title}　{times}</option>'
@@ -79,7 +91,7 @@ def render_reader(md: str, dest: Path) -> None:
         '{before}<p class="speech">{speech}</p>{after}</article>'.format(**line)
         for line in lines
     )
-    html = (PAGE.replace("<!--options-->", options)
+    html = (PAGE.replace("/*NEWS*/", json.dumps(news,ensure_ascii=False)).replace("<!--options-->", options)
             .replace("<!--frames-->", frames)
             .replace("<!--script-->", script))
     dest.write_text(html, encoding="utf-8")
@@ -90,7 +102,7 @@ PAGE = r"""<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: https://pub.timedg.com https://www-file.huawei.com; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
 <title>2026 Agent 年度回顾 · 导演对读</title>
 <style>
 :root {
@@ -136,7 +148,10 @@ figure { min-width:0; min-height:0; display:flex; flex-direction:column; justify
 #time { order:2 }
 h2 { font-size:clamp(23px,2.1vw,38px); line-height:1.42; font-weight:650; text-wrap:balance; margin-bottom:clamp(16px,3vh,30px) }
 #frame { position:relative; width:100%; max-height:100%; min-height:0; flex:0 1 auto; border-radius:12px; overflow:hidden }
-#frame img { display:block; width:100%; height:auto; max-height:calc(100dvh - 376px); object-fit:contain }
+#newsbar[hidden]{display:none} #newsbar {grid-column:span 2;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;margin-top:8px}
+#newsbar a {color:var(--soft);text-decoration:underline}
+#switchPic {background:#ffe6b2;border-radius:8px;padding:6px 10px;white-space:nowrap}
+#frame img { display:block; aspect-ratio:16/9; width:100%; height:auto; max-height:calc(100dvh - 376px); object-fit:contain }
 #frame [hidden] { display:none }
 #frame .zoom { display:grid; place-items:center; position:absolute; bottom:12px; right:12px; width:32px; height:32px; border-radius:7px; background:#fffefaee; border:1px solid #123f3820 }
 #frame .zoom svg { width:17px; height:17px }
@@ -273,6 +288,7 @@ dialog p { color:white; text-align:center; margin-top:12px; font-size:15px; line
       <!--frames-->
       <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></span>
     </button>
+    <div id="newsbar" hidden><a id="source" target="_blank" rel="noopener noreferrer"></a><button id="switchPic"></button></div>
     <figcaption><span id="shot" class="mono"></span><span id="caption"></span></figcaption>
   </figure>
   <section id="script" aria-label="口播稿，点击段落切换配图" tabindex="0"><!--script--></section>
@@ -293,6 +309,37 @@ dialog p { color:white; text-align:center; margin-top:12px; font-size:15px; line
 <script>
 const $ = id => document.getElementById(id)
 const panel = $('script'), rows = [...panel.children], chapters = $('chapters')
+const news = /*NEWS*/
+const remote = new Image()
+remote.referrerPolicy = 'no-referrer'
+remote.hidden = true
+$('frame').prepend(remote)
+let preferPhoto = true
+function displayArt(){
+  const {art,caption}=rows[active].dataset
+  const info=news[art]
+  const local=$('art-'+art)
+  if (image) image.hidden=true
+  $('newsbar').hidden=!info
+  image=local
+  if(info){
+    const [title,credit,href,url]=info
+    $('source').href=href
+    $('source').textContent=credit+' ↗'
+    if(preferPhoto && remote.src!==url) remote.src=url
+    if(preferPhoto && remote.complete && remote.naturalWidth) image=remote
+    $('switchPic').textContent=image===remote?'看插图':preferPhoto?(remote.complete?'重试现场照':'加载中…'):'看现场照'
+  }
+  image.hidden=false
+  image.alt=image===remote?info[0]:caption
+  $('caption').textContent=image.alt
+}
+remote.onload=remote.onerror=displayArt
+$('switchPic').onclick=()=>{
+  preferPhoto=image!==remote
+  if(preferPhoto && !remote.naturalWidth)remote.removeAttribute('src')
+  displayArt()
+}
 const dialog = document.querySelector('dialog')
 const pad = n => String(n).padStart(2, '0')
 let active = -1, image, size = window.innerWidth <= 820 ? 20 : 24
@@ -309,15 +356,9 @@ function show(index) {
   $('number').textContent = 'CH. ' + no
   $('title').textContent = title
   $('time').textContent = time
-  const nextImage = $('art-' + art)
-  if (image !== nextImage) {
-    if (image) image.hidden = true
-    image = nextImage
-    image.hidden = false
-  }
-  image.alt = caption
+  displayArt()
   $('shot').textContent = '图 ' + pad(Number(art) + 1)
-  $('caption').textContent = caption
+
   $('count').innerHTML = '<b>' + pad(index+1) + '</b> / ' + pad(rows.length) + ' 段'
   $('prev').disabled = index === 0
   $('next').disabled = index === rows.length-1

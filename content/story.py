@@ -289,4 +289,9 @@ def make_story():
     body+=path('M76 423Q294 406 572 421',ORANGE,10)
     body+=word(68,553,'同样的六道题，明年再试。',37,550,GREEN)
     add(8,3,'night','合上电脑，回到那封周二改周四的邮件',body,'#FAF4E4')
+    # 现场照片与这些段落的离线插图配对。
+    for pos, key, original in [((1,2),'01-desk.svg',(1,0)), ((6,10),'06-factory.svg',(6,9)), ((8,0),'08-queue.svg',(8,0))]:
+        src, caption = frames[original]
+        (STORY/key).write_bytes((STORY/src).read_bytes())
+        frames[pos] = (key,caption)
     return frames
