@@ -16,6 +16,12 @@
 | 07 | [许愿式生产力测试](content/benchmark/briefs.md) · [三家六题记录表](content/benchmark/runs.csv) |
 | 08 | [2027 展望](content/outlook.md) |
 
+## 漫画转场试色
+
+[朱红黑白版](previews/scarlet.mp4) · [电光蓝荧光黄版](previews/volt.mp4) · [并排看四组关键帧](previews/comic.jpg) · [渲染脚本](pilot/comic/render.mjs)
+
+两版均为 16 秒，使用相同的镜头和节拍。重点比较三格分镜的阅读顺序，以及斜切后标题的辨识度。
+
 ## 看图排练
 
 ![图文对读页预览](previews/reader.png)
