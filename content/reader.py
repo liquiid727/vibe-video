@@ -52,6 +52,8 @@ PRODUCTS = {'dots': {'name': 'OpenAI · Dots',
                      'https://images.ctfassets.net/kftzwdyauwt9/5ON8TpNvUDmxxaoyZikbxL/83fc5ad49b8283ebe1a28876ed9550f6/skydive-macos-dock-hover.png']],
          'videos': [['官方演示 ↗', 'https://www.youtube.com/watch?v=suIHOhNhgao']]}}
 
+PRODUCTS.update(json.loads(Path(__file__).with_name("gallery.json").read_text()))
+
 CHAPTER = re.compile(r"## (\d{2})\s+\[([^\]]+)\]\([^)]+\)\s+(\d\d:\d\d–\d\d:\d\d)")
 PICTURE = re.compile(r"!\[([^\]]*)\]\(([^)]+\.svg)\)")
 DIRECTION = re.compile(r"【([^】]+)】\s*(.*)", re.S)
@@ -140,7 +142,7 @@ PAGE = r"""<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: https://pub.timedg.com https://www-file.huawei.com https://images.ctfassets.net https://imgpai.thepaper.cn https://wstatic-prod-boc.krafton.com; media-src https://cdn.openai.com; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: https://pub.timedg.com https://www-file.huawei.com https://images.ctfassets.net https://imgpai.thepaper.cn https://wstatic-prod-boc.krafton.com https://assets.claude.com https://openclaw.ai https://www.microsoft.com https://blogs.nvidia.com https://www.deepseek.com https://api-docs.deepseek.com; media-src https://cdn.openai.com; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
 <title>2026 Agent 年度回顾 · 导演对读</title>
 <style>
 :root {
@@ -300,6 +302,13 @@ dialog p { color:white; text-align:center; margin-top:12px; font-size:15px; line
 #material .chosen {background:var(--ink);color:white}
 #clip {width:100%;aspect-ratio:16/9;max-height:42vh;background:#103a32;grid-column:span 2}
 @media(max-width:820px){#clip{max-height:23vh}#material{flex-wrap:nowrap;overflow:auto;max-width:88vw}#material>*{white-space:nowrap}}
+#material {position:relative;flex-wrap:nowrap;overflow-x:auto;max-width:100%;min-width:0;align-items:center;padding-bottom:3px}
+#material button {flex:none;display:grid;justify-items:center;gap:3px;padding:5px;font-size:12px}
+#material img {width:86px;height:46px;object-fit:contain;background:white;border-radius:3px}
+#material a {flex:none;white-space:nowrap}
+#material button:has(img[hidden]){min-width:72px}
+@media(max-width:820px){#material {max-width:88vw}#material img{width:69px;height:36px}}
+@media(max-height:600px){#material img{display:none}}
 </style>
 </head>
 <body>
@@ -360,7 +369,15 @@ let productInfo
 function material(row){
   const n = rows.filter(r=>r.dataset.chapter===row.dataset.chapter).indexOf(row)
   const k = row.dataset.chapter+'-'+n
-  const selection = {'3-1':['sky',0],'6-0':['dots',0],'6-1':['dots',1],
+  const selection = {
+    '0-1':['6',0],'1-1':['27',1],'1-4':['19',2],'1-5':['19',3],'1-6':['dots',4],
+    '2-1':['7',0],'2-2':['14',0],'2-4':['39',0],'2-5':['19',2],'2-6':['41',0],
+    '2-7':['14',2],'2-8':['42',0],'2-9':['42',1],'2-10':['14',1],
+    '3-0':['6',1],'3-2':['19',0],'3-7':['32',0],'3-8':['44',0],
+    '4-0':['45',0],'4-1':['53',0],'4-2':['45',1],'4-3':['53',1],'4-4':['50',0],'4-5':['51',1],'7-1':['511',-1],
+    '5-1':['7',0],'5-2':['7',6],'5-4':['7',1],'5-5':['7',4],'5-8':['14',3],'5-9':['14',1],
+    '7-4':['513',-1],'7-6':['512',-1],'7-7':['510',-1],
+    '3-1':['sky',0],'6-0':['dots',0],'6-1':['dots',1],
     '6-2':['dots',-1],'6-3':['star',0],'6-4':['star',1],'6-5':['star',-1],
     '6-6':['pub',0],'6-7':['pub',-1],'6-8':['pub',0],'7-0':['sky',1]}[k]
   const bar=$('material'),clip=$('clip')
@@ -376,12 +393,16 @@ function material(row){
     if(key==='dots')bar.querySelector('a').textContent='播放介绍'
     productInfo=[group.images[i][0]+' · '+group.name,group.name,group.url,group.images[i][1]+(group.images[i][1].includes('images.ctfassets.net')?'?w=1200&fm=webp&q=78':'')]
     preferPhoto=i!==-1
-    Array.from(bar.children).forEach((b,j)=>b.classList.toggle('chosen',i===j && preferPhoto))
+    Array.from(bar.querySelectorAll("button")).forEach((b,j)=>b.classList.toggle('chosen',i===j && preferPhoto))
     displayArt()
   }
   group.images.forEach(([label,url],i)=>{
     const btn=document.createElement('button')
-    btn.textContent=label;btn.onclick=()=>{choose(i);btn.scrollIntoView({block:"nearest",inline:"nearest"})};bar.append(btn)
+    const thumb=new Image()
+    thumb.alt='';thumb.referrerPolicy='no-referrer';thumb.loading='lazy'
+    thumb.src=url+(url.includes('images.ctfassets.net')?'?w=1200&fm=webp&q=78':'')
+    thumb.onerror=()=>thumb.hidden=true
+    btn.append(thumb,document.createTextNode(label));btn.onclick=()=>{choose(i);btn.scrollIntoView({block:"nearest",inline:"nearest"})};bar.append(btn)
   })
   for(const [label,url] of group.videos){
     const link=document.createElement('a')
@@ -393,14 +414,15 @@ function material(row){
       link.textContent='返回截图'
       clip.play().catch(()=>{if(clip.hidden)return; reset();link.onclick=null;link.textContent='打开原视频 ↗'})
     }
-    bar.append(link)
+    bar.prepend(link)
   }
   const i=Math.max(0,start)
   productInfo=[group.images[i][0]+' · '+group.name,group.name,group.url,group.images[i][1]+(group.images[i][1].includes('images.ctfassets.net')?'?w=1200&fm=webp&q=78':'')]
 
   preferPhoto=start>=0
-  if(preferPhoto)bar.children[i].classList.add('chosen')
+  if(preferPhoto)bar.querySelectorAll("button")[i].classList.add('chosen')
   bar.scrollLeft=0
+  if(start>0 && !group.videos.length)bar.scrollLeft=Math.max(0,bar.querySelectorAll("button")[start].offsetLeft-bar.offsetLeft-8)
 }
 const news = /*NEWS*/
 const remote = new Image()
@@ -423,6 +445,7 @@ function displayArt(){
     if(preferPhoto && remote.complete && remote.naturalWidth) image=remote
     $('switchPic').textContent=image===remote?'看插图':preferPhoto?(remote.complete?'重试图片':'加载中…'):'看原图'
   }
+  if(productInfo) $('material').querySelectorAll('button').forEach(btn=>btn.classList.toggle('chosen', image===remote && btn.textContent===productInfo[0].split(' · ')[0]))
   image.hidden=false
   image.alt=image===remote?info[0]:caption
   $('caption').textContent=image.alt

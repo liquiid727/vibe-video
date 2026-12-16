@@ -2,7 +2,7 @@
 
 [2026 Agent 技术年度回顾与 2027 展望](../flow.md) · 主持人连读稿 · 2026-12-16
 
-[看图排练](reader.html) · [无提示纯口播](voice.md) · [图标](../assets/story/icons/README.md)
+[看图排练](reader.html) · [产品图与视频索引](gallery.md) · [无提示纯口播](voice.md) · [图标](../assets/story/icons/README.md)
 
 【】内是表演提示，加粗处稍重读。方括号里的制作备注不用念。各章时间为剪辑预算。案例和第 07 章的实测结果，须在取得真实素材后更新。点击每章标题可以回查画面建议和证据。
 

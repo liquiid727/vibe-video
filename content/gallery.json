@@ -1,0 +1,368 @@
+{
+  "6": {
+    "name": "OpenAI · Codex 研究预览",
+    "url": "https://openai.com/index/introducing-codex/",
+    "images": [
+      [
+        "任务面板",
+        "https://images.ctfassets.net/kftzwdyauwt9/6wYGm9QST2WYLbPJl5YwZC/1e63f3bfb458ce891db4f94a52052240/Codex_Blog_Header_V5.png"
+      ],
+      [
+        "测试变更",
+        "https://images.ctfassets.net/kftzwdyauwt9/54k0jAjnoskIxjmVLNeYWa/cf4dab9c09773ef6a1c99f5a21b185bf/Codex_Citations_01.png"
+      ],
+      [
+        "终端记录",
+        "https://images.ctfassets.net/kftzwdyauwt9/2yhhXNiYjyEYmc9q5bMHkt/b503f2919724d3be8e6863d9a3ec1403/Codex_Citations_02.png"
+      ]
+    ],
+    "videos": []
+  },
+  "7": {
+    "name": "Anthropic · 工作流",
+    "url": "https://www.anthropic.com/research/building-effective-agents",
+    "images": [
+      [
+        "增强模型",
+        "https://assets.claude.com/bba3d0e7336751fea8440726d52709047334962d.png?w=2560&q=70&fm=webp&fit=max"
+      ],
+      [
+        "提示链",
+        "https://assets.claude.com/430f593e41769039c477d3e4d6222dc9ad304816.png?w=2560&q=70&fm=webp&fit=max"
+      ],
+      [
+        "路由",
+        "https://assets.claude.com/65050af354d6cb7a930735dc3c6f6e693b9385a4.png?w=2560&q=70&fm=webp&fit=max"
+      ],
+      [
+        "并行",
+        "https://assets.claude.com/1ac29508ce49cac6f58ec37dd360982dd618cbaa.png?w=2560&q=70&fm=webp&fit=max"
+      ],
+      [
+        "编排",
+        "https://assets.claude.com/c8fc5373e187c2e37ab755fac1cf82b3bf366718.png?w=2560&q=70&fm=webp&fit=max"
+      ],
+      [
+        "评估循环",
+        "https://assets.claude.com/4b2dd710371f70a2380356de4ee3ebbf902f319c.png?w=2560&q=70&fm=webp&fit=max"
+      ],
+      [
+        "自主执行",
+        "https://assets.claude.com/ecba32d35b19d94e892c3c89c3bf59b130e25eb0.png?w=2560&q=70&fm=webp&fit=max"
+      ],
+      [
+        "交互流程",
+        "https://assets.claude.com/41f764808903bc7f18215b43f04e3ed4fc72e2ca.png?w=2560&q=70&fm=webp&fit=max"
+      ]
+    ],
+    "videos": []
+  },
+  "14": {
+    "name": "OpenAI · Harness 工程",
+    "url": "https://openai.com/index/harness-engineering/",
+    "images": [
+      [
+        "浏览器驱动",
+        "https://images.ctfassets.net/kftzwdyauwt9/1Gu58eNlqDEuITmbqJDmq9/1e2e62f7e15fb16d2da0da5407240564/fig_1__codex_drives_the_app_.png"
+      ],
+      [
+        "观测工具",
+        "https://images.ctfassets.net/kftzwdyauwt9/4Xr18TZ5G4Bh8zIgsTFIVK/f7ae689ddd8c31664e39d809b0973425/OAI_Harness_engineering_Giving_Codex_a_full_observability_stack_desktop-light__1_.svg"
+      ],
+      [
+        "知识边界",
+        "https://images.ctfassets.net/kftzwdyauwt9/7uWHsJIC6o3uQPsnQ2Avz9/8be3e321892054bd215afb2b250a176a/OAI_Harness_engineering_The_limits_of_agent_knowledge_desktop-light.png"
+      ],
+      [
+        "分层架构",
+        "https://images.ctfassets.net/kftzwdyauwt9/4Rlip1H3T9apPlSmWs7Wr8/7708c176bfbe11951e06ad8e2b83bf01/OAI_Harness_engineering_Layered_domain_architecture_with_explicit_cross-cutting_boundries_desktop-light.png"
+      ]
+    ],
+    "videos": []
+  },
+  "19": {
+    "name": "Anthropic · 托管运行环境",
+    "url": "https://www.anthropic.com/research/managed-agents",
+    "images": [
+      [
+        "运行环境",
+        "https://assets.claude.com/903b624ada206b10753a24c6a1367e74a869165d.png?w=2560&q=70&fm=webp&fit=max"
+      ],
+      [
+        "组件对照",
+        "https://assets.claude.com/7e932a72d45541a6a8a7585181f10efbf018d5c8.png?w=2560&q=70&fm=webp&fit=max"
+      ],
+      [
+        "会话与框架",
+        "https://assets.claude.com/62203b5b91fee236b0e2752e96ff564044bcbc2a.png?w=2560&q=70&fm=webp&fit=max"
+      ],
+      [
+        "框架与沙箱",
+        "https://assets.claude.com/1dff25b906f1c276cfb27c2a36638b1128dc4d2a.png?w=2560&q=70&fm=webp&fit=max"
+      ]
+    ],
+    "videos": []
+  },
+  "27": {
+    "name": "OpenClaw · 8 月版回顾",
+    "url": "https://openclaw.ai/blog/openclaw-2-accidentally",
+    "images": [
+      [
+        "项目配图",
+        "https://openclaw.ai/blog/openclaw-2-accidentally/openclaw-2-hero.jpg"
+      ],
+      [
+        "浏览器界面",
+        "https://openclaw.ai/blog/openclaw-2-accidentally/browser-app.jpg"
+      ],
+      [
+        "多人协作",
+        "https://openclaw.ai/blog/openclaw-2-accidentally/multiplayer-dashboard.jpg"
+      ]
+    ],
+    "videos": []
+  },
+  "32": {
+    "name": "Microsoft · 官方数据",
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+    "images": [
+      [
+        "企业应用图表",
+        "https://www.microsoft.com/en-us/copilot/blog/wp-content/uploads/sites/2/2026/11/image-15-1024x576.webp"
+      ]
+    ],
+    "videos": []
+  },
+  "39": {
+    "name": "Anthropic · 上下文工程",
+    "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+    "images": [
+      [
+        "上下文选择",
+        "https://assets.claude.com/40cb719b19a16e6b505519933a19250177f25bb8.png?w=2560&q=70&fm=webp&fit=max"
+      ],
+      [
+        "系统提示",
+        "https://assets.claude.com/519a8efee7ac74f4e8c9c96af1bc9408eb3ccc75.png?w=2560&q=70&fm=webp&fit=max"
+      ]
+    ],
+    "videos": []
+  },
+  "41": {
+    "name": "Anthropic · 多智能体研究",
+    "url": "https://www.anthropic.com/research/multi-agent-research-system",
+    "images": [
+      [
+        "研究架构",
+        "https://assets.claude.com/1198befc0b33726c45692ac40f764022f4de1bf2.png?w=2560&q=70&fm=webp&fit=max"
+      ],
+      [
+        "协作流程",
+        "https://assets.claude.com/3bde53c9578d74f6e05c3e515e20b910c5a8c20a.png?w=2560&q=70&fm=webp&fit=max"
+      ],
+      [
+        "执行轨迹",
+        "https://assets.claude.com/ba255d00e4c7be101b2fe98a9c709e97d71eebee.png?w=2560&q=70&fm=webp&fit=max"
+      ]
+    ],
+    "videos": []
+  },
+  "42": {
+    "name": "Anthropic · 任务评测",
+    "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+    "images": [
+      [
+        "单轮与多轮",
+        "https://assets.claude.com/bd42e7b2f3e9bb5218142796d3ede4816588dec0.png?w=2560&q=70&fm=webp&fit=max"
+      ],
+      [
+        "评测组成",
+        "https://assets.claude.com/0205b36f9639fc27f2f6566f73cb56b06f59d555.png?w=2560&q=70&fm=webp&fit=max"
+      ],
+      [
+        "通过概率",
+        "https://assets.claude.com/3ddac5be07a0773922ec9df06afec55922f8194a.png?w=2560&q=70&fm=webp&fit=max"
+      ],
+      [
+        "建设步骤",
+        "https://assets.claude.com/0db40cc0e14402222a179fc6297b9c8818e97c8a.png?w=2560&q=70&fm=webp&fit=max"
+      ],
+      [
+        "质量边界",
+        "https://assets.claude.com/b77b8dbb7c2e57f063fbc8a087a853d5809b74b0.png?w=2560&q=70&fm=webp&fit=max"
+      ]
+    ],
+    "videos": []
+  },
+  "44": {
+    "name": "NVIDIA · 工具包",
+    "url": "https://blogs.nvidia.com/blog/enterprise-platforms-agent-toolkit/",
+    "images": [
+      [
+        "发布配图",
+        "https://blogs.nvidia.com/wp-content/uploads/2026/10/agentic-ai-agent-toolkit-pr-berlin-social-1920x1080-5811548-1280x720.jpg"
+      ]
+    ],
+    "videos": []
+  },
+  "45": {
+    "name": "DeepSeek · 开发者预览",
+    "url": "https://www.deepseek.com/harness/zh/",
+    "images": [
+      [
+        "插件设置",
+        "https://www.deepseek.com/harness/images/harness/feat-plugin.png"
+      ],
+      [
+        "日志回放",
+        "https://www.deepseek.com/harness/images/harness/trajectory-real-view.zh.png"
+      ]
+    ],
+    "videos": []
+  },
+  "53": {
+    "name": "DeepSeek · Harness",
+    "url": "https://www.deepseek.com/zh/harness/",
+    "images": [
+      [
+        "插件管理",
+        "https://www.deepseek.com/harness/images/feat-plugins-zh.webp"
+      ],
+      [
+        "运行轨迹",
+        "https://www.deepseek.com/harness/images/feat-trace-zh.webp"
+      ]
+    ],
+    "videos": []
+  },
+  "50": {
+    "name": "DeepSeek · 10 月演示",
+    "url": "https://api-docs.deepseek.com/zh-cn/news/news261017/",
+    "images": [
+      [
+        "建筑漫游",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261017_case1.gif"
+      ],
+      [
+        "赛车场景",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261017_case2.gif"
+      ],
+      [
+        "机器人",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261017_case3.gif"
+      ],
+      [
+        "城市模拟",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261017_case4.gif"
+      ]
+    ],
+    "videos": []
+  },
+  "51": {
+    "name": "DeepSeek · 12 月官方演示",
+    "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/",
+    "images": [
+      [
+        "评测表",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261214_benchmark_table_cn.png"
+      ],
+      [
+        "性能耗时",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261214_perf_time_cn.png"
+      ]
+    ],
+    "videos": []
+  },
+  "510": {
+    "name": "DeepSeek · 12 月官方演示",
+    "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/",
+    "images": [
+      [
+        "选品①",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261214_case1_1.gif"
+      ],
+      [
+        "选品②",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261214_case1_2.gif"
+      ],
+      [
+        "选品③",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261214_case1_3.gif"
+      ],
+      [
+        "选品④",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261214_case1_4.gif"
+      ]
+    ],
+    "videos": []
+  },
+  "511": {
+    "name": "DeepSeek · 12 月官方演示",
+    "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/",
+    "images": [
+      [
+        "岗位①",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261214_case2_1.gif"
+      ],
+      [
+        "岗位②",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261214_case2_2.gif"
+      ],
+      [
+        "岗位③",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261214_case2_3.gif"
+      ],
+      [
+        "岗位④",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261214_case2_4.gif"
+      ]
+    ],
+    "videos": []
+  },
+  "512": {
+    "name": "DeepSeek · 12 月官方演示",
+    "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/",
+    "images": [
+      [
+        "室内①",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261214_case3_1.gif"
+      ],
+      [
+        "室内②",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261214_case3_2.gif"
+      ],
+      [
+        "室内③",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261214_case3_3.gif"
+      ],
+      [
+        "室内④",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261214_case3_4.gif"
+      ]
+    ],
+    "videos": []
+  },
+  "513": {
+    "name": "DeepSeek · 12 月官方演示",
+    "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/",
+    "images": [
+      [
+        "汇报①",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261214_case4_1.gif"
+      ],
+      [
+        "汇报②",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261214_case4_2.gif"
+      ],
+      [
+        "汇报③",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261214_case4_3.gif"
+      ],
+      [
+        "汇报④",
+        "https://api-docs.deepseek.com/zh-cn/img/v4.1_261214_wish1.gif"
+      ]
+    ],
+    "videos": []
+  }
+}
