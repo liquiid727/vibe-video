@@ -1,14 +1,20 @@
+import sharp from 'sharp'
 import {chromium} from 'playwright-core'
 import {readFileSync as read} from 'node:fs'
 import {spawn} from 'node:child_process'
 import {once} from 'node:events'
 const b=await chromium.launch({executablePath:process.env.PRODUCER_HEADLESS_SHELL_PATH}),p=await b.newPage()
 const data=['art/lobster','icons/chat','icons/gear','icons/check','icons/bell','icons/coffee','icons/mail','icons/folder','icons/paper','icons/slides','icons/clock'].map(n=>'data:image/svg+xml;base64,'+read('../assets/story/'+n+'.svg').toString('base64'))
-for(let i of [1,2])data.push('data:image/jpeg;base64,'+read('work/queue'+i+'.jpg').toString('base64'))
+for(let i of [1,2]){
+ const photo=await sharp('work/queue'+i+'.jpg').resize(2160).sharpen({sigma:1.25,m1:0.65,m2:1.15}).png().toBuffer()
+ data.push('data:image/png;base64,'+photo.toString('base64'))
+}
 await p.evaluate(async ([data,lines])=>{
 const imgs=await Promise.all(data.map(async u=>{let i=new Image();i.src=u;await i.decode();return i}))
-let c=document.createElement('canvas');c.width=1280;c.height=720
+let c=document.createElement('canvas');c.width=1920;c.height=1080
 const g=c.getContext('2d'),D='#103e36',Y='#ffcf67',P='#faf4e4',O='#ff784c',M='#90e0c2'
+g.scale(1.5,1.5)
+g.imageSmoothingQuality='high'
 function box(x,y,w,h,f,r=0){g.fillStyle=f;g.beginPath();g.roundRect(x,y,w,h,r);g.fill()}
 function txt(v,x,y,s,f=D,a='left'){g.font='bold '+s+'px Arial,"PingFang SC"';g.textAlign=a;g.fillStyle=f;g.fillText(v,x,y)}
 function pic(i,x,y,w){g.drawImage(imgs[i],x-w/2,y-w/2,w,w)}
@@ -16,9 +22,9 @@ window.draw=t=>{
 const n=lines.filter(l=>t>=l[0]-.04).length-1,e=(a,d=.52)=>1-Math.pow(1-Math.max(0,Math.min(1,(t-a)/d)),3),q=i=>lines[i][0],dark=n>=12&&n<22||n>=33
 box(0,0,1280,720,dark?D:P)
 if(n<5){
-let j=n<3?11:12,w=1280*(1.02+.019*(t-(j===11?0:6))),h=w*imgs[j].height/imgs[j].width
+let j=n<3?11:12,w=1280*(1.005+.006*(t-(j===11?0:6))),h=w*imgs[j].height/imgs[j].width
 g.drawImage(imgs[j],640-w/2,360-h/2,w,h)
-box(0,0,1280,720,'#02191136');box(55,46,422,64,D,10);txt('深圳   /   2026.03.06',80,90,34,P)
+box(0,0,1280,720,'#02191114');box(55,46,422,64,D,10);txt('深圳   /   2026.03.06',80,90,34,P)
 box(55,120,422,42,'#102722de',7);txt('深圳特区报   ·   3 月 9 日报道配图',76,149,22,P)
 if(n===2) {box(0,0,1280,720,'#092b25ae');txt('排什么呢？',640,404,108,Y,'center')}
 if(n===4)txt('OpenClaw',63,551,96,'white')
@@ -62,9 +68,9 @@ box(381,416,427,4,M);let f=e(q(34),1.8);pic(6,394+397*f,416,95);if(t>88)pic(3,11
 if(n>=0&&t<lines[n][1]+.045){let cap=lines[n][2];if(n===6&&t<12.72)cap='咱们先去…'
 txt('',0,0,36);let w=g.measureText(cap).width+60;box(640-w/2,618,w,68,'#061e1bea',16);txt(cap,640,664,36,'white','center')}
 if(t>89)box(0,0,1280,720,'rgba(0,0,0,'+(t-89)+')')
-return c.toDataURL('image/jpeg',.94).split(',')[1]
+return c.toDataURL('image/png').split(',')[1]
 }
 },[data,JSON.parse(read('work/cues.json'))])
-let proc=spawn('ffmpeg','-loglevel error -y -f image2pipe -framerate 24 -vcodec mjpeg -i - -i work/opmix.wav -c:v libx264 -preset veryfast -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart ../previews/opening.mp4'.split(' '),{stdio:['pipe','inherit','inherit']})
+let proc=spawn('ffmpeg','-loglevel error -y -f image2pipe -framerate 24 -vcodec png -i - -i work/opmix.wav -c:v libx264 -preset veryfast -crf 15 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart ../previews/opening-hd.mp4'.split(' '),{stdio:['pipe','inherit','inherit']})
 for(let i=0;i<2160;i++)if(!proc.stdin.write(Buffer.from(await p.evaluate(t=>window.draw(t),i/24),'base64')))await once(proc.stdin,'drain')
 proc.stdin.end();await once(proc,'close');await b.close()
