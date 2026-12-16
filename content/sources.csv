@@ -1,0 +1,76 @@
+序号,章节,文中引用,资料URL,整理日,画面使用状态
+S01,00 / 01,新华社 3 月 10 日报道,https://www3.xinhuanet.com/politics/20260310/7cef44b941354fca858b9e10ce9dd085/c.html,2026-12-16,查证参考，素材权限另核
+S02,00,2022 年 ChatGPT,https://openai.com/index/chatgpt/,2026-12-16,查证参考，素材权限另核
+S03,00,2024 年 Computer Use 公测,https://www.anthropic.com/news/3-5-models-and-computer-use,2026-12-16,查证参考，素材权限另核
+S04,00,2024 年 MCP 发布,https://www.anthropic.com/news/model-context-protocol,2026-12-16,查证参考，素材权限另核
+S05,00,2025 年 Claude Code 研究预览,https://www.anthropic.com/news/claude-3-7-sonnet,2026-12-16,查证参考，素材权限另核
+S06,00,Codex 云端研究预览,https://openai.com/index/introducing-codex/,2026-12-16,查证参考，素材权限另核
+S07,00 / 05,2024 年工作流与 Agent 的区分,https://www.anthropic.com/research/building-effective-agents,2026-12-16,查证参考，素材权限另核
+S08,00 / 02,2025 年跨会话任务的实验,https://www.anthropic.com/research/effective-harnesses-for-long-running-agents,2026-12-16,查证参考，素材权限另核
+S09,01,新华社后续走访,https://app.xinhuanet.com/news/article.html?articleId=202604036f6bd6a5cd354b3695e2fda69e34f761,2026-12-16,查证参考，素材权限另核
+S10,01 / 03,Anthropic 7 月回顾确认 Cowork 于 1 月推出,https://claude.com/resources/articles/how-people-are-using-claude-cowork,2026-12-16,查证参考，素材权限另核
+S11,01,OpenClaw 项目作者介绍更名与聊天应用入口,https://openclaw.ai/blog/introducing-openclaw,2026-12-16,查证参考，素材权限另核
+S12,01 / 03,Codex 桌面应用,https://openai.com/index/introducing-the-codex-app/,2026-12-16,查证参考，素材权限另核
+S13,01 / 02,OpenAI 工程复盘,https://openai.com/index/harness-engineering/,2026-12-16,查证参考，素材权限另核
+S14,01,Anthropic 对 Claude Code 的观察,https://www.anthropic.com/research/measuring-agent-autonomy,2026-12-16,查证参考，素材权限另核
+S15,01,北京日报另有现场报道,https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/202603/t20260310_240398.html,2026-12-16,查证参考，素材权限另核
+S16,01 / 03,微软介绍 Copilot Cowork 研究预览,https://blogs.microsoft.com/blog/2026/03/09/introducing-the-first-frontier-suite-built-on-intelligence-trust/,2026-12-16,查证参考，素材权限另核
+S17,01 / 03,NVIDIA 公布 NemoClaw,https://nvidianews.nvidia.com/news/nvidia-announces-nemoclaw,2026-12-16,查证参考，素材权限另核
+S18,01 / 02 / 03 / 05 / 08,Anthropic 公开 Managed Agents 的组件拆分,https://www.anthropic.com/research/managed-agents,2026-12-16,查证参考，素材权限另核
+S19,01 / 04,DeepSeek V4-Pro 与 V4-Flash 接入 API,https://api-docs.deepseek.com/zh-cn/updates/,2026-12-16,查证参考，素材权限另核
+S20,01 / 02 / 03,Google 介绍 Gemini Spark,https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/,2026-12-16,查证参考，素材权限另核
+S21,01,OpenAI 的 Codex 用户分析,https://openai.com/index/codex-for-knowledge-work/,2026-12-16,查证参考，素材权限另核
+S22,01 / 06,PUBG Ally Duo 限时测试,https://pubg.com/en/news/10179,2026-12-16,查证参考，素材权限另核
+S23,01 / 02 / 05,MCP 发布新规范,https://blog.modelcontextprotocol.io/posts/2026-07-28/,2026-12-16,查证参考，素材权限另核
+S24,01 / 03,Spark 接入 Chrome,https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/,2026-12-16,查证参考，素材权限另核
+S25,01 / 03,Managed Agents 新增会话预算,https://claude.com/changelog/managed-agents-session-spend-limits,2026-12-16,查证参考，素材权限另核
+S26,01,OpenClaw 2.0 团队回顾,https://openclaw.ai/blog/openclaw-2-accidentally,2026-12-16,查证参考，素材权限另核
+S27,01 / 03,Meta Muse,https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/,2026-12-16,查证参考，素材权限另核
+S28,01 / 02 / 03 / 06 / 08,OpenAI Dots,https://openai.com/index/introducing-dots/,2026-12-16,查证参考，素材权限另核
+S29,01 / 02,Anthropic 宣布将 Agent Skills 捐给 AAIF,https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation,2026-12-16,查证参考，素材权限另核
+S30,01 / 04,DeepSeek 研究原型提交,https://github.com/deepseek-ai/dsh-superagent-prototype/commit/8c32a9dc5d72c033816c6a8110b37f40cf94fba4,2026-12-16,查证参考，素材权限另核
+S31,01 / 02 / 03 / 08,微软向 Frontier 客户推出 Autopilot,https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/,2026-12-16,查证参考，素材权限另核
+S32,01 / 06,ChatGPT 发布记录,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,2026-12-16,查证参考，素材权限另核
+S33,01 / 07,GPT-6.3 Astra,https://help.openai.com/en/articles/9624314-model-release-notes,2026-12-16,查证参考，素材权限另核
+S34,01 / 02 / 03 / 07,Skydive,https://openai.com/index/meet-skydive/,2026-12-16,查证参考，素材权限另核
+S35,01,OpenAI 发布企业使用观察,https://openai.com/index/enterprise-ai-in-2027/,2026-12-16,查证参考，素材权限另核
+S36,02,技能目录,https://agentskills.io/home,2026-12-16,查证参考，素材权限另核
+S37,02 / 04,DeepSeek 指南,https://api-docs.deepseek.com/zh-cn/guides/computer_use/,2026-12-16,查证参考，素材权限另核
+S38,02,上下文压缩和笔记,https://www.anthropic.com/research/effective-context-engineering-for-ai-agents,2026-12-16,查证参考，素材权限另核
+S39,02 / 08,跨会话记忆存储,https://platform.claude.com/docs/en/managed-agents/memory,2026-12-16,查证参考，素材权限另核
+S40,02,Anthropic 的并行检索实践,https://www.anthropic.com/research/multi-agent-research-system,2026-12-16,查证参考，素材权限另核
+S41,02 / 05 / 07,1 月 9 日的评测实践,https://www.anthropic.com/research/demystifying-evals-for-ai-agents,2026-12-16,查证参考，素材权限另核
+S42,03,4 月 8 日托管服务公测,https://claude.com/resources/articles/claude-managed-agents,2026-12-16,查证参考，素材权限另核
+S43,03,10 月 21 日 Agent Toolkit 扩展,https://blogs.nvidia.com/blog/enterprise-platforms-agent-toolkit/,2026-12-16,查证参考，素材权限另核
+S44,04 / 06,开发者预览页,https://www.deepseek.com/harness/zh/,2026-12-16,查证参考，素材权限另核
+S45,04 / 06,原型说明,https://github.com/deepseek-ai/dsh-superagent-prototype,2026-12-16,查证参考，素材权限另核
+S46,04,执行说明,https://github.com/deepseek-ai/dsh-superagent-prototype/blob/main/docs/003-execution.md,2026-12-16,查证参考，素材权限另核
+S47,04,DSH 候选版 v0.1.0-rc.7,https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.1.0-rc.7,2026-12-16,查证参考，素材权限另核
+S48,04,V4.1 Flash,https://api-docs.deepseek.com/zh-cn/news/news260910/,2026-12-16,查证参考，素材权限另核
+S49,04,Flash-1017 公告,https://api-docs.deepseek.com/zh-cn/news/news261017/,2026-12-16,查证参考，素材权限另核
+S50,04 / 07,V4.1-Flash-1214,https://api-docs.deepseek.com/zh-cn/news/news261214/,2026-12-16,查证参考，素材权限另核
+S51,04,DSH v0.3.0-rc.2,https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2,2026-12-16,查证参考，素材权限另核
+S52,04,产品页,https://www.deepseek.com/zh/harness/,2026-12-16,查证参考，素材权限另核
+S53,04,8c32a9d 的原型说明,https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/README.md,2026-12-16,查证参考，素材权限另核
+S54,04,GitHub 消息源,https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/src/sources/github.ts,2026-12-16,查证参考，素材权限另核
+S55,04,规则与引擎,https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/docs/007-architecture.md,2026-12-16,查证参考，素材权限另核
+S56,04,执行文档第 23–29 行,https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/docs/003-execution.md#L23-L29,2026-12-16,查证参考，素材权限另核
+S57,04,执行器,https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/src/executor/dsh.ts#L23-L24,2026-12-16,查证参考，素材权限另核
+S58,04,状态存储,https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/src/app/store.ts#L1-L2,2026-12-16,查证参考，素材权限另核
+S59,04,工单阶段与触发条件,https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/docs/003-execution.md#L7-L21,2026-12-16,查证参考，素材权限另核
+S60,04,唤醒正在等评审的执行会话,https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/docs/003-execution.md#L90,2026-12-16,查证参考，素材权限另核
+S61,04,恢复说明,https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/docs/003-execution.md,2026-12-16,查证参考，素材权限另核
+S62,06,制作团队 12 月 1 日访谈,https://www.thepaper.cn/newsDetail_forward_34598484,2026-12-16,查证参考，素材权限另核
+S63,06,米游社官方动态,https://www.miyoushe.com/planet/accountCenter/postList?id=378227988,2026-12-16,查证参考，素材权限另核
+S64,06 / 08,6 月 25 日 NVIDIA 对 KRAFTON 的技术访谈,https://developer.nvidia.com/blog/how-krafton-built-pubg-ally-a-co-playable-character-powered-by-nvidia-ace/,2026-12-16,查证参考，素材权限另核
+S65,06,Manus 发布文,https://manus.im/en/blog/introducing-manus-2-0,2026-12-16,查证参考，素材权限另核
+S66,06,Talkie 创角页,https://www.talkie-ai.com/pages/create-ai-character,2026-12-16,查证参考，素材权限另核
+S67,06,PolyBuzz 角色对话入口,https://www.polybuzz.ai/character/chat/create-your-own-rp-UbLre,2026-12-16,查证参考，素材权限另核
+S68,06 / 08,自动采购说明,https://www.accio.com/work/documents/en/help-automated-sourcing.html,2026-12-16,查证参考，素材权限另核
+S69,06,腾讯产品指南,https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Product-Guide,2026-12-16,查证参考，素材权限另核
+S70,06,蚂蚁集团公告,https://www.antgroup.com/press-releases/1765785600000,2026-12-16,查证参考，素材权限另核
+S71,06,厂商多语言语音案例,https://www.sobot.io/blog/sobot-upgraded-outbound-voicebot/,2026-12-16,查证参考，素材权限另核
+S72,06,华为 10 月 27 日项目材料,https://www.huawei.com/cn/news/2026/10/nisco-yuanye-steelmodel,2026-12-16,查证参考，素材权限另核
+S73,06,双方 2025 年制造业白皮书,https://atos.net/wp-content/uploads/2025/07/atos-whitepaper-sovereign-genai-for-manufacturing-co-authored-by-atos-and-flender-2025.pdf,2026-12-16,查证参考，素材权限另核
+S74,07,ReAct 论文,https://arxiv.org/abs/2210.03629,2026-12-16,查证参考，素材权限另核
+S75,07,同一版 PDF,https://arxiv.org/pdf/2210.03629,2026-12-16,查证参考，素材权限另核

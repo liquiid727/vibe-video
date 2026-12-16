@@ -1,24 +1,27 @@
-# Vibe Video
+# Vibe Video · 2026 Agent 技术年度回顾与 2027 展望
 
-## 2026 Agent 技术年度回顾与 2027 展望
+**关掉对话框以后，AI 还在做什么？**
 
-从模型智能到数字生产力。这期视频从一份年终汇报出发，观察 Agent 在实际工作中能走多远。
+从三月深圳排队装“龙虾”切入，回看 2026 年的产品、工程和产业变化。九章，约 25 分钟。资料截至 2026 年 12 月 16 日，实测及拍摄尚未进行。
 
-- [年刊选题初稿](2026-agent-annual-review-2027-outlook.md)
-- [六章结构、样片分镜与生产流程](flow.md)
-- [原始策划讨论](references/flow-original.txt)
-- [应用架构](assets/agent-evolution-stages.png)和[技术栈地图](assets/agent-technology-stack.png)
+[读策划案](flow.md) · [读完整试读稿](content/narration.md) · [查来源](content/sources.csv) · [看视觉与分镜](DESIGN.md)
 
-初稿记录选题形成时的想法。产品名称和日期请对照流程文档里的事实校对表。
+| 正片 | 内容 |
+|---|---|
+| 00–01 | [开篇、2022–2027 时间线及 2026 逐月大事](content/timeline.md) |
+| 02 | [技术关键词与 Harness Engineering](content/keywords.md) |
+| 03–04 | [全球六家公司](content/global.md) · [DeepSeek 与 DSH 源码专题](content/deepseek.md) |
+| 05 | [六种架构与十层技术栈](content/architecture.md) |
+| 06 | [产品实景与十个产业选题](content/cases.md) |
+| 07 | [许愿式生产力测试](content/benchmark/briefs.md) · [三家六题记录表](content/benchmark/runs.csv) |
+| 08 | [2027 展望](content/outlook.md) |
 
-## 50 秒跨章样片
+## 修改与试读
 
-[观看或下载 MP4](https://github.com/liquiid727/vibe-video/raw/refs/heads/feature-2026-review/previews/pilot.mp4) · [中文字幕](previews/pilot.zh-CN.srt) · [工程与重渲染](pilot/README.md) · [分镜](DESIGN.md) · [质检](quality-report.md)
+改稿时直接编辑上表中的分章文件。通常用引用段落写口播，第 04 章读分镜表中栏，第 07 章读开场和每题的“录屏前导”。回到仓库根目录运行 `python3 content/compile.py`，可重新生成连读稿和来源表，并检查时间码、文件引用和测试材料。连读稿内的实测留白要等录屏后再填。
 
-![从年终汇报到季度数字核验的 12 帧预览](previews/contact-sheet.jpg)
+## 原始素材与历史实验
 
-样片含中文合成试读、原创配乐和模拟数据演示。39 秒起展示在本地网页修改第四季度订单量并导出 PPTX 的过程。三家产品横测留待正片。
-
-- [交互年报与运行说明](pilot/report/README.md)
-- [改数前 PPTX](pilot/report/exports/2026-orders-before.pptx) · [改数后 PPTX](pilot/report/exports/2026-orders-after.pptx)
-- [封面排版](previews/cover.png) · [技术图参考](previews/stack.png)
+- [选题初稿](2026-agent-annual-review-2027-outlook.md)和[原始讨论](references/flow-original.txt)保留原貌，名称、日期及章节安排以本次查证为准。
+- [跨年演进图](assets/agent-timeline-2022-2027.png) · [应用架构](assets/agent-evolution-stages.png) · [技术栈](assets/agent-technology-stack.png)
+- [50 秒技术样片](previews/pilot.mp4) · [旧分镜](references/pilot-design.md) · [渲染工程](pilot/README.md) · [演示网页](pilot/report/README.md) · [实验质检](quality-report.md)。旧样片用模拟订单验证网页交互和编码，不能当成模型实测证据。

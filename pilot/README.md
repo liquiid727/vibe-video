@@ -1,6 +1,6 @@
 # 50 秒样片工程
 
-[成片](../previews/pilot.mp4) · [字幕](../previews/pilot.zh-CN.srt) · [分镜与素材出处](../DESIGN.md) · [检查记录](../quality-report.md)
+[成片](../previews/pilot.mp4) · [字幕](../previews/pilot.zh-CN.srt) · [分镜与素材出处](../references/pilot-design.md) · [检查记录](../quality-report.md)
 
 ## 重渲染
 
