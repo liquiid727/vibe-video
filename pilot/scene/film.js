@@ -222,7 +222,13 @@ function report(t){
 function captions(t,night){
  let l=window.lines.find(row=>row[0]<=t&&row[1]>t);
  if(!l)return;
- txt(l[2],960,993,47,night?P:B,550,'center',sans,1)
+ const text=l[2],col=night?P:B,accent=night?M:A;
+ c.font='550 47px '+sans;
+ const width=Math.min(1660,c.measureText(text).width+86),x=960-width/2,y=956;
+ c.fillStyle=night?'#0C211EED':'#FFFFF2EE';
+ c.beginPath();c.roundRect(x,y,width,74,16);c.fill();
+ c.fillStyle=accent;c.fillRect(x,y,8,74);
+ txt(text,960,993,47,col,550,'center',sans,1)
 }
 function wipe(t,at,col){
  let v=unit(t,at-.19,.38); if(v===0||v===1)return;

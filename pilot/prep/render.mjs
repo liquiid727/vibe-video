@@ -5,6 +5,9 @@ import {spawn,execFileSync} from 'node:child_process';
 import {once} from 'node:events';
 import {mkdirSync,writeFileSync} from 'node:fs';
 const quick=process.argv.includes('--stills'),smoke=process.argv.includes('--smoke');
+const outputIndex=process.argv.indexOf('--output');
+const requestedOutput=outputIndex>=0?process.argv[outputIndex+1]:null;
+if(outputIndex>=0&&!requestedOutput)throw Error('--output needs a file path');
 const count=smoke?150:1500;
 const sample=[.8,1.94,3.83,6.67,9.69,13.48,16.8,20.74,23.3,25.6,28.5,30.7,33.65,37.8,40.22,42.8,43.63,46.42,49.2];
 const folder='output/playwright/';
@@ -52,7 +55,7 @@ if(quick){
  }
  console.log('Seek verified across 6 frames');
 }else{
- const dest=smoke?'work/five-seconds.mp4':'../previews/pilot.mp4';
+  const dest=smoke?'work/five-seconds.mp4':(requestedOutput||'../previews/pilot.mp4');
  const ff=spawn('ffmpeg',['-loglevel','error','-y','-f','image2pipe','-framerate','30','-vcodec','png','-i','-','-i','scene/mix.wav','-map','0:v','-map','1:a','-t',String(count/30),'-vf','scale=out_color_matrix=bt709:in_range=full:out_range=tv,format=yuv420p','-c:v','libx264','-threads','5','-preset','fast','-crf','14','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','224k','-ar','48000','-movflags','+faststart',dest],{stdio:['pipe','inherit','inherit']});
  for(let i=0;i<count;i++){
  const img=await frame(i/30);
